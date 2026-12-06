@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import { useLang } from "../context/langContext";
+import { ui } from "../i18n/ui";
 
 export type NavItem = {
   ref: string;
@@ -7,6 +9,7 @@ export type NavItem = {
 
 export const useNavbar = () => {
   const [openNav, setOpenNav] = useState<boolean>(false);
+  const { lang } = useLang();
 
   const handleWindowResize = () =>
     window.innerWidth >= 960 && setOpenNav(false);
@@ -18,10 +21,11 @@ export const useNavbar = () => {
     };
   }, []);
   const listNav: Array<NavItem> = [
-    { ref: "home", value: "Sobre mi" },
-    { ref: "experian", value: "Experiencia Laboral" },
-    { ref: "projects", value: "Proyectos" },
-    { ref: "contactUs", value: "Contacto" },
+    { ref: "home", value: ui.nav.home[lang] },
+    { ref: "experian", value: ui.nav.experian[lang] },
+    { ref: "projects", value: ui.nav.projects[lang] },
+    { ref: "certifications", value: ui.nav.certifications[lang] },
+    { ref: "contactUs", value: ui.nav.contactUs[lang] },
   ];
 
   return { openNav, setOpenNav, listNav };

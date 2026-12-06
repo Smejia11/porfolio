@@ -3,7 +3,13 @@ import { useSectionContext } from "./useSectionContext";
 import { match } from "ts-pattern";
 
 const useScroll = () => {
-  const { homeRef, contactUsRef, experianRef, projectsRef } = useSectionContext();
+  const {
+    homeRef,
+    contactUsRef,
+    experianRef,
+    projectsRef,
+    certificationsRef,
+  } = useSectionContext();
   const scrollToSection = useCallback(
     (elementRef: { current: { offsetTop: any } }) => {
       try {
@@ -25,9 +31,17 @@ const useScroll = () => {
         .with("contactUs", () => scrollToSection(contactUsRef))
         .with("experian", () => scrollToSection(experianRef))
         .with("projects", () => scrollToSection(projectsRef))
+        .with("certifications", () => scrollToSection(certificationsRef))
         .otherwise(() => scrollToSection(homeRef)),
 
-    [contactUsRef, homeRef, scrollToSection, experianRef, projectsRef]
+    [
+      contactUsRef,
+      homeRef,
+      scrollToSection,
+      experianRef,
+      projectsRef,
+      certificationsRef,
+    ]
   );
   const redirectionHome = useCallback(
     () => scrollToSection(homeRef),

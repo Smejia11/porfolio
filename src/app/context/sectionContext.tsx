@@ -5,6 +5,7 @@ interface SectionContextProps {
   contactUsRef: RefObject<any>;
   experianRef: RefObject<any>;
   projectsRef: RefObject<any>;
+  certificationsRef: RefObject<any>;
 }
 
 export const SectionContext = createContext<SectionContextProps | undefined>(
@@ -16,12 +17,14 @@ export const SectionProvider: FC<{ children: ReactNode }> = ({ children }) => {
   const contactUsRef = useRef<any>(null);
   const experianRef = useRef<any>(null);
   const projectsRef = useRef<any>(null);
+  const certificationsRef = useRef<any>(null);
 
   const contextValue: SectionContextProps = {
     homeRef,
     contactUsRef,
     experianRef,
     projectsRef,
+    certificationsRef,
   };
 
   return (

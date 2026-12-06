@@ -1,13 +1,16 @@
 import { Typography } from "@material-tailwind/react";
 import { infoData } from "../data/info";
+import { useLang } from "../context/langContext";
+import { ui } from "../i18n/ui";
 
 
 export function FooterWithLogo() {
   const currentYear = new Date().getFullYear();
+  const { lang } = useLang();
   return (
     <footer className="w-full bg-white p-9">
       <div className="flex flex-row flex-wrap items-center justify-center gap-y-6 gap-x-12 bg-white text-center md:justify-between">
-        <img src="/sm.svg" alt="logo-ct" className="w-12" />
+        <img src="/sm.svg" alt="Santiago Mejia" className="w-12" />
         <ul className="flex flex-wrap items-center gap-y-2 gap-x-8">
           <li>
             <Typography
@@ -16,7 +19,7 @@ export function FooterWithLogo() {
               color="blue-gray"
               className="font-normal transition-colors hover:text-blue-500 focus:text-blue-500"
             >
-              Sobre mí
+              {ui.footer.about[lang]}
             </Typography>
           </li>
           <li>
@@ -27,7 +30,7 @@ export function FooterWithLogo() {
               color="blue-gray"
               className="font-normal transition-colors hover:text-blue-500 focus:text-blue-500"
             >
-              Contribuir
+              {ui.footer.contribute[lang]}
             </Typography>
           </li>
         </ul>

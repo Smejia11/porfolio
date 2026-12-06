@@ -7,8 +7,10 @@ import {
 import { aboundMe, infoData } from "../data/info";
 import { CardFooter } from "@material-tailwind/react";
 import { FaLinkedin, FaGithub } from "react-icons/fa";
+import { useLang } from "../context/langContext";
 
 export function ProfileCard() {
+  const { lang } = useLang();
   return (
     <Card className="w-full max-w-sm md:max-w-md lg:max-w-lg shadow-lg rounded-xl p-4">
       <CardHeader floated={false} className="h-80">
@@ -19,10 +21,10 @@ export function ProfileCard() {
           {aboundMe.name}
         </Typography>
         <Typography color="blue-gray" className="font-medium" textGradient>
-          {aboundMe.title}
+          {aboundMe.title[lang]}
         </Typography>
         <Typography color="blue-gray" className="font-medium">
-          {aboundMe.description}
+          {aboundMe.description[lang]}
         </Typography>
       </CardBody>
       <CardFooter className="flex justify-center gap-7 pt-2">

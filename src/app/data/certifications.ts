@@ -1,0 +1,53 @@
+import type { Localized } from "../i18n/types";
+
+// `toVerify`: notas para el autor sobre datos sin confirmar. Mientras exista,
+// la tarjeta muestra [VERIFICAR].
+export interface Certification {
+  id: string;
+  title: string;
+  code?: string;
+  issuer: string;
+  platform: string;
+  verifyUrl: string;
+  date?: Localized;
+  appliedIn?: { label: string; url: string };
+  toVerify?: string[];
+}
+
+export const certifications: Certification[] = [
+  {
+    id: "lfd121",
+    title: "Developing Secure Software",
+    code: "LFD121",
+    issuer: "The Linux Foundation",
+    platform: "Credly",
+    verifyUrl:
+      "https://www.credly.com/badges/16304419-2905-4ae0-9e90-41a13f04fdae/public_url",
+    // El README de la librería declara que sigue las prácticas de este curso.
+    appliedIn: {
+      label: "express-validator-regex-timeout-sm",
+      url: "https://github.com/Smejia11/express-validator-regex-timeout-sm#security-practices-of-this-project",
+    },
+    date: { es: "Dic. 2026", en: "Dec 2026" },
+  },
+  {
+    id: "skf100",
+    title: "Understanding the OWASP® Top 10 Security Threats",
+    // Código según Credly. El banner muestra "LFD122".
+    code: "SKF100",
+    issuer: "The Linux Foundation",
+    platform: "Credly",
+    verifyUrl:
+      "https://www.credly.com/badges/c30b0619-1505-4058-855f-9bcacf6e04e6/public_url",
+    date: { es: "Nov. 2026", en: "Nov 2026" },
+  },
+  {
+    id: "ai-fluency",
+    title: "AI Fluency: Framework and foundations",
+    issuer: "Anthropic",
+    platform: "Claude Academy",
+    verifyUrl:
+      "https://academy.claude.com/verify/31beda3a9e91e370228f774cced4849d",
+    date: { es: "Dic. 2026", en: "Dec 2026" },
+  },
+];

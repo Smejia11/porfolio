@@ -11,9 +11,11 @@ import NavList from "./NavList";
 import { useNavbar } from "@/app/hooks/useNavbar";
 import { ReactNode } from "react";
 import { aboundMe } from "../data/info";
+import { useLang } from "../context/langContext";
 
 export function NavbarSimple(): ReactNode {
   const { openNav, setOpenNav, listNav } = useNavbar();
+  const { lang } = useLang();
   return (
     <Navbar className="mx-auto max-w-screen-xl w-full">
       <div
@@ -32,7 +34,7 @@ export function NavbarSimple(): ReactNode {
           <div>
             <Typography variant="h6">{aboundMe.name}</Typography>
             <Typography variant="small" color="gray" className="font-normal">
-              {aboundMe.title}
+              {aboundMe.title[lang]}
             </Typography>
           </div>
         </div>
