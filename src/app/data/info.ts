@@ -91,8 +91,8 @@ export const experience: Experience[] = [
         en: "Developed scalable microservices with Node.js and integrated an API Gateway for centralized, secure and efficient endpoint management. I also built dynamic, reusable user interfaces with React.js.",
       },
       {
-        es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación, llevándolos a su arquitectura modular con inyección de dependencias.",
-        en: "Migrated the logging, events and authentication services from Express to NestJS, moving them to its modular architecture with dependency injection.",
+        es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación; este último con JWT mediante Passport y rutas protegidas con guards de NestJS.",
+        en: "Migrated the logging, events and authentication services from Express to NestJS; the latter uses JWT via Passport, with routes protected by NestJS guards.",
       },
     ],
     // Tecnologías nombradas en los logros.
