@@ -79,24 +79,42 @@ export const experience: Experience[] = [
     },
     highlights: [
       {
-        es: "Contribuí a la mejora de la estabilidad y el rendimiento de la aplicación, soportando un incremento de más de 4,000 usuarios en seis meses sin comprometer la calidad.",
-        en: "Contributed to improving the application's stability and performance, supporting growth of more than 4,000 users in six months without compromising quality.",
+        es: "Construí la API integradora que sincroniza con el core asegurador SISE las cotizaciones, emisiones y pólizas guardadas en MongoDB, con políticas de manejo de errores y reintentos con backoff exponencial.",
+        en: "Built the integration API that syncs the quotes, policy issuances and policies stored in MongoDB with the SISE insurance core, with error-handling policies and retries with exponential backoff.",
+      },
+      {
+        es: "Desarrollé microservicios en Node.js, con imágenes Docker optimizadas, en una plataforma de 14 microservicios sobre Azure Kubernetes Service (AKS), e integré un API Gateway con circuit breaker para gestionar los endpoints de forma centralizada y segura. También construí interfaces reutilizables con React.",
+        en: "Developed Node.js microservices, with optimized Docker images, in a 14-microservice platform on Azure Kubernetes Service (AKS), and integrated an API Gateway with a circuit breaker for centralized, secure endpoint management. I also built reusable React interfaces.",
+      },
+      {
+        es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación; este último con JWT mediante Passport y rutas protegidas con guards de NestJS.",
+        en: "Migrated the logging, events and authentication services from Express to NestJS; the latter uses JWT via Passport, with routes protected by NestJS guards.",
+      },
+      {
+        es: "Corregí los hallazgos de una prueba de penetración (pentesting): cabeceras de seguridad HTTP y vulnerabilidades del OWASP Top 10.",
+        en: "Fixed the findings of a penetration test: HTTP security headers and OWASP Top 10 vulnerabilities.",
       },
       {
         es: "Implementé soluciones de caché y procesamiento asíncrono utilizando Redis, mejorando el rendimiento de la aplicación en un 40%.",
         en: "Implemented caching and asynchronous processing solutions using Redis, improving application performance by 40%.",
       },
       {
-        es: "Desarrollé microservicios escalables con Node.js e integré un API Gateway para la gestión centralizada, segura y eficiente de los endpoints. Además, construí interfaces de usuario dinámicas y reutilizables con React.js.",
-        en: "Developed scalable microservices with Node.js and integrated an API Gateway for centralized, secure and efficient endpoint management. I also built dynamic, reusable user interfaces with React.js.",
-      },
-      {
-        es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación; este último con JWT mediante Passport y rutas protegidas con guards de NestJS.",
-        en: "Migrated the logging, events and authentication services from Express to NestJS; the latter uses JWT via Passport, with routes protected by NestJS guards.",
+        es: "Contribuí a la mejora de la estabilidad y el rendimiento de la aplicación, soportando un incremento de más de 4,000 usuarios en seis meses sin comprometer la calidad.",
+        en: "Contributed to improving the application's stability and performance, supporting growth of more than 4,000 users in six months without compromising quality.",
       },
     ],
     // Tecnologías nombradas en los logros.
-    technologies: ["Node.js", "NestJS", "Microservices", "API Gateway", "Redis", "React"],
+    technologies: [
+      "Node.js",
+      "NestJS",
+      "MongoDB",
+      "Redis",
+      "Docker",
+      "Kubernetes (AKS)",
+      "Azure",
+      "API Gateway",
+      "React",
+    ],
     links: [
       {
         label: "iConnectance",
@@ -123,8 +141,12 @@ export const experience: Experience[] = [
     },
     highlights: [
       {
-        es: "Desarrollé lógica de negocio para resolver problemas de sincronización de registros en la nube, garantizando la consistencia de datos en entornos distribuidos.",
-        en: "Developed business logic to solve cloud record synchronization problems, ensuring data consistency in distributed environments.",
+        es: "Desarrollé lógica de negocio para sincronizar registros desde las máquinas de vending hacia la nube (API en Spring Boot y Amazon S3), con manejo de errores y reintentos con backoff exponencial, garantizando la consistencia de datos en un entorno distribuido.",
+        en: "Developed business logic to sync records from vending machines to the cloud (Spring Boot API and Amazon S3), with error handling and retries with exponential backoff, ensuring data consistency in a distributed environment.",
+      },
+      {
+        es: "Construí el reprocesamiento de la tabla de ventas de MySQL a MongoDB, con lecturas por bloques a ritmo controlado, y una función AWS Lambda en Node.js que totaliza las ventas periódicamente.",
+        en: "Built the reprocessing of the MySQL sales table into MongoDB, with batched reads at a controlled pace, and an AWS Lambda function in Node.js that periodically totals sales.",
       },
       {
         es: "Optimicé aplicaciones web mediante técnicas avanzadas como render-as-you-fetch y estrategias de memoization en React.",
@@ -132,7 +154,16 @@ export const experience: Experience[] = [
       },
     ],
     // Stack indicado por el autor.
-    technologies: ["React", "Java", "Spring Boot", "MySQL"],
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "MongoDB",
+      "AWS S3",
+      "AWS Lambda",
+      "Node.js",
+      "React",
+    ],
     links: [
       {
         label: "Noacloud",

@@ -221,17 +221,33 @@ export const privateProjects: Project[] = [
       en: "Web platform · Noatec S.A.S.",
     },
     summary: {
-      es: "Plataforma de almacenamiento y gestión de información en la nube que permite a los usuarios mantenerse conectados con su negocio en todo momento y lugar. Facilita el monitoreo de información veraz, precisa y en tiempo real, con un enfoque transversal que aporta valor a distintas unidades de negocio.",
-      en: "Cloud platform for storing and managing information that keeps users connected to their business anytime, anywhere. It enables monitoring of accurate, real-time information, with a cross-cutting approach that adds value to different business units.",
+      es: "Plataforma en la nube para almacenar, gestionar y monitorear en tiempo real la información del negocio de vending de Noatec.",
+      en: "Cloud platform for storing, managing and monitoring Noatec's vending business data in real time.",
     },
+    highlights: [
+      {
+        es: "Construí la sincronización de imágenes con Amazon S3: una tarea periódica en cada máquina de vending sube las fotos del usuario que dispensa y del producto dispensado a una API en Spring Boot, que las sincroniza con S3, con reintentos con backoff exponencial ante fallos.",
+        en: "Built the image sync to Amazon S3: a periodic task on each vending machine uploads photos of the dispensing user and the dispensed product to a Spring Boot API, which syncs them to S3, retrying with exponential backoff on failure.",
+      },
+      {
+        es: "Construí una API que reprocesa la tabla de ventas de MySQL a MongoDB: lee en bloques, a un ritmo controlado, e inserta cada bloque en MongoDB.",
+        en: "Built an API that reprocesses the MySQL sales table into MongoDB: it reads in batches, at a controlled pace, and inserts each batch into MongoDB.",
+      },
+      {
+        es: "Construí una función AWS Lambda en Node.js que calcula periódicamente el total de ventas.",
+        en: "Built an AWS Lambda function in Node.js that periodically calculates total sales.",
+      },
+    ],
     technologies: [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "MongoDB",
+      "AWS S3",
+      "AWS Lambda",
+      "Node.js",
       "React",
       "TypeScript",
-      "Node.js",
-      "MySQL",
-      "AWS",
-      "Spring Boot",
-      "Serverless",
     ],
     links: [
       {
@@ -252,18 +268,32 @@ export const privateProjects: Project[] = [
       es: "Plataforma omnicanal y configurable de portales de autogestión. Acelera y potencia las transacciones entre compañías de seguros, productores, asegurados y otras entidades del sector asegurador.",
       en: "Omnichannel, configurable self-service portal platform. It speeds up and strengthens transactions between insurance companies, brokers, policyholders and other entities in the insurance sector.",
     },
+    highlights: [
+      {
+        es: "Desarrollé APIs y sus imágenes Docker optimizadas en una plataforma de 14 microservicios desplegada en Azure Kubernetes Service (AKS).",
+        en: "Developed APIs and their optimized Docker images in a 14-microservice platform deployed on Azure Kubernetes Service (AKS).",
+      },
+      {
+        es: "Construí la API integradora que sincroniza con el core asegurador SISE las cotizaciones, emisiones y pólizas guardadas en MongoDB, con manejo de errores y reintentos con backoff exponencial.",
+        en: "Built the integration API that syncs the quotes, policy issuances and policies stored in MongoDB with the SISE insurance core, with error handling and retries with exponential backoff.",
+      },
+      {
+        es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación (JWT con Passport y guards).",
+        en: "Migrated the logging, events and authentication services from Express to NestJS (JWT with Passport and guards).",
+      },
+    ],
     technologies: [
-      "React",
-      "TypeScript",
       "Node.js",
       "NestJS",
       "Express",
-      "Azure",
-      "Docker",
-      "Kubernetes",
-      "Redis",
       "MongoDB",
+      "Redis",
+      "Docker",
+      "Kubernetes (AKS)",
+      "Azure",
       "Microservices",
+      "React",
+      "TypeScript",
     ],
     links: [
       {
