@@ -158,6 +158,56 @@ export const openSourceProjects: Project[] = [
     ],
   },
   {
+    id: "api-gateway",
+    title: "ApiGateway",
+    kicker: { es: "API Gateway · Express", en: "API Gateway · Express" },
+    summary: {
+      es: "Puerta de entrada HTTP que autentica con JWT y reenvía cada ruta a su microservicio, sin exponer los servicios internos.",
+      en: "HTTP entry point that authenticates with JWT and forwards each route to its microservice, keeping internal services hidden.",
+    },
+    highlights: [
+      {
+        es: "Passport con dos estrategias JWT (interna y de servicios externos) y algoritmo fijado; rate limiting, Helmet y CORS con lista blanca.",
+        en: "Passport with two JWT strategies (internal and external services) and a pinned algorithm; rate limiting, Helmet and a CORS allowlist.",
+      },
+      {
+        es: "Proxy en streaming que propaga X-Request-Id; 502 si el servicio está caído y 504 al vencer el timeout, nunca peticiones colgadas.",
+        en: "Streaming proxy that propagates X-Request-Id; 502 when the service is down and 504 on timeout, never a hanging request.",
+      },
+      {
+        es: "Logs JSON con Authorization redactado, apagado ordenado con SIGTERM y 23 pruebas con Supertest contra un upstream real en GitHub Actions.",
+        en: "JSON logs with Authorization redacted, graceful SIGTERM shutdown and 23 Supertest tests against a real upstream on GitHub Actions.",
+      },
+    ],
+    technologies: ["Node.js", "TypeScript", "Express", "Passport", "JWT"],
+    links: [{ label: GITHUB, url: "https://github.com/Smejia11/ApiGateway" }],
+  },
+  {
+    id: "queue-api",
+    title: "QueueApi",
+    kicker: { es: "API · Colas en segundo plano", en: "API · Background jobs" },
+    summary: {
+      es: "Saca el trabajo lento de la petición HTTP: el cliente encola una tarea, un worker de BullMQ la procesa y el cliente consulta su estado o descarga el resultado en Excel.",
+      en: "Moves slow work out of the HTTP request: the client enqueues a task, a BullMQ worker processes it and the client checks its status or downloads the result as Excel.",
+    },
+    highlights: [
+      {
+        es: "Reintentos con backoff exponencial, expiración automática de trabajos y estado real de BullMQ (en cola, procesando, reintentando, completado, error).",
+        en: "Retries with exponential backoff, automatic job expiry and real BullMQ state (queued, processing, retrying, completed, error).",
+      },
+      {
+        es: "Solo acepta colas con worker registrado; el token del cliente nunca se guarda en Redis; apagado ordenado que espera los trabajos en curso.",
+        en: "Only accepts queues with a registered worker; the client's token is never stored in Redis; graceful shutdown waits for running jobs.",
+      },
+      {
+        es: "26 pruebas contra Redis real con workers reales; CI con contenedor de Redis y construcción de la imagen Docker.",
+        en: "26 tests against a real Redis with real workers; CI with a Redis container and a Docker image build.",
+      },
+    ],
+    technologies: ["Node.js", "TypeScript", "Express", "BullMQ", "Redis", "Docker"],
+    links: [{ label: GITHUB, url: "https://github.com/Smejia11/QueueApi" }],
+  },
+  {
     id: "node-ads-facebook",
     title: "node-ads-facebook",
     kicker: {
@@ -189,17 +239,6 @@ export const openSourceProjects: Project[] = [
         url: "https://github.com/Smejia11/node-ads-facebook",
       },
     ],
-  },
-  {
-    id: "queue-api",
-    title: "QueueApi",
-    kicker: { es: "API · Colas", en: "API · Queues" },
-    summary: {
-      es: "API para crear colas basadas en BullMQ y Express.",
-      en: "API to create queues based on BullMQ and Express.",
-    },
-    technologies: ["TypeScript", "Node.js", "Express", "Redis", "BullMQ"],
-    links: [{ label: GITHUB, url: "https://github.com/Smejia11/QueueApi" }],
   },
   {
     id: "fetch-custom",
