@@ -123,8 +123,8 @@ export const experience: Experience[] = [
     },
     highlights: [
       {
-        es: "Desarrollé lógica de negocio para resolver problemas de sincronización de registros en la nube, garantizando la consistencia de datos en entornos distribuidos.",
-        en: "Developed business logic to solve cloud record synchronization problems, ensuring data consistency in distributed environments.",
+        es: "Desarrollé lógica de negocio para sincronizar registros desde las máquinas de vending hacia la nube (API en Spring Boot y Amazon S3), garantizando la consistencia de datos en un entorno distribuido.",
+        en: "Developed business logic to sync records from vending machines to the cloud (Spring Boot API and Amazon S3), ensuring data consistency in a distributed environment.",
       },
       {
         es: "Optimicé aplicaciones web mediante técnicas avanzadas como render-as-you-fetch y estrategias de memoization en React.",
@@ -132,7 +132,7 @@ export const experience: Experience[] = [
       },
     ],
     // Stack indicado por el autor.
-    technologies: ["React", "Java", "Spring Boot", "MySQL"],
+    technologies: ["React", "Java", "Spring Boot", "MySQL", "AWS S3"],
     links: [
       {
         label: "Noacloud",

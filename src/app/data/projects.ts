@@ -221,17 +221,32 @@ export const privateProjects: Project[] = [
       en: "Web platform · Noatec S.A.S.",
     },
     summary: {
-      es: "Plataforma de almacenamiento y gestión de información en la nube que permite a los usuarios mantenerse conectados con su negocio en todo momento y lugar. Facilita el monitoreo de información veraz, precisa y en tiempo real, con un enfoque transversal que aporta valor a distintas unidades de negocio.",
-      en: "Cloud platform for storing and managing information that keeps users connected to their business anytime, anywhere. It enables monitoring of accurate, real-time information, with a cross-cutting approach that adds value to different business units.",
+      es: "Plataforma en la nube para almacenar, gestionar y monitorear en tiempo real la información del negocio de vending de Noatec.",
+      en: "Cloud platform for storing, managing and monitoring Noatec's vending business data in real time.",
     },
+    highlights: [
+      {
+        es: "Sincronización de imágenes hacia Amazon S3: una tarea periódica en cada máquina de vending sube los registros a una API en Spring Boot, que los sincroniza con S3.",
+        en: "Image sync to Amazon S3: a periodic task on each vending machine uploads the records to a Spring Boot API, which syncs them to S3.",
+      },
+      {
+        es: "Una API que lee la tabla de ventas de la base de datos relacional (MySQL) y la reprocesa a NoSQL.",
+        en: "An API that reads the sales table from the relational database (MySQL) and reprocesses it into NoSQL.",
+      },
+      {
+        es: "Una función serverless que calcula periódicamente el total de ventas.",
+        en: "A serverless function that periodically calculates total sales.",
+      },
+    ],
     technologies: [
+      "Spring Boot",
+      "MySQL",
+      "NoSQL",
+      "AWS S3",
+      "Serverless",
       "React",
       "TypeScript",
       "Node.js",
-      "MySQL",
-      "AWS",
-      "Spring Boot",
-      "Serverless",
     ],
     links: [
       {
