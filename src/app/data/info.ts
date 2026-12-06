@@ -94,7 +94,7 @@ export const experience: Experience[] = [
         en: "Developed scalable microservices with Node.js and integrated an API Gateway for centralized, secure and efficient endpoint management. I also built dynamic, reusable user interfaces with React.js.",
       },
     ],
-    // Solo tecnologías nombradas en los logros.
+    // Tecnologías nombradas en los logros.
     technologies: ["Node.js", "Microservices", "API Gateway", "Redis", "React"],
     links: [
       {
@@ -131,7 +131,8 @@ export const experience: Experience[] = [
         en: "Optimized web applications using advanced techniques such as render-as-you-fetch and memoization strategies in React.",
       },
     ],
-    technologies: ["React"],
+    // Stack indicado por el autor.
+    technologies: ["React", "Java", "Spring Boot", "MySQL"],
     links: [
       {
         label: "Noacloud",
