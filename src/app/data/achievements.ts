@@ -73,14 +73,13 @@ export const certifications: Certification[] = [
     issuer: "The Linux Foundation",
     platform: "Credly",
     verifyUrl:
-      "https://www.credly.com/badges/c30b0619-1505-4058-855f-9bcacf6e04e6/linked_in_profile",
+      "https://www.credly.com/badges/16304419-2905-4ae0-9e90-41a13f04fdae/public_url",
     // El README de la librería declara que sigue las prácticas de este curso.
     appliedIn: {
       label: "express-validator-regex-timeout-sm",
       url: `${LIBRARY_REPO}#security-practices-of-this-project`,
     },
     toVerify: [
-      "Confirmar que este enlace de Credly corresponde a LFD121 (no se pudo abrir credly.com desde el entorno de revisión).",
       "Añadir la fecha de emisión que muestra Credly.",
     ],
   },
@@ -91,9 +90,9 @@ export const certifications: Certification[] = [
     issuer: "The Linux Foundation",
     platform: "Credly",
     verifyUrl:
-      "https://www.credly.com/badges/16304419-2905-4ae0-9e90-41a13f04fdae/linked_in_profile",
+      "https://www.credly.com/badges/c30b0619-1505-4058-855f-9bcacf6e04e6/public_url",
     toVerify: [
-      "Confirmar que este enlace de Credly corresponde a LFD122 (no se pudo abrir credly.com desde el entorno de revisión).",
+      "Confirmar que este enlace de Credly corresponde a LFD122 (asignado por descarte: el otro enlace es LFD121).",
       "Añadir la fecha de emisión que muestra Credly.",
     ],
   },
