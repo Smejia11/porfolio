@@ -124,6 +124,36 @@ export const openSourceProjects: Project[] = [
     ],
   },
   {
+    id: "franchise-api",
+    title: "franchise-api",
+    kicker: { es: "API REST · Spring Boot", en: "REST API · Spring Boot" },
+    summary: {
+      es: "API REST versionada (/v1) para gestionar franquicias, sucursales y productos con su stock, y consultar el producto con más stock de cada sucursal.",
+      en: "Versioned REST API (/v1) to manage franchises, branches and products with their stock, and to query the product with the most stock in each branch.",
+    },
+    highlights: [
+      {
+        es: "Actualizaciones atómicas sobre documentos anidados en MongoDB con MongoTemplate y arrayFilters (sucursal → producto).",
+        en: "Atomic updates on nested MongoDB documents with MongoTemplate and arrayFilters (branch → product).",
+      },
+      {
+        es: "Errores 404 uniformes con @RestControllerAdvice.",
+        en: "Uniform 404 errors with @RestControllerAdvice.",
+      },
+      {
+        es: "Imagen Docker multi-stage y Docker Compose con MongoDB.",
+        en: "Multi-stage Docker image and Docker Compose with MongoDB.",
+      },
+    ],
+    technologies: ["Java 21", "Spring Boot 4", "MongoDB", "Docker"],
+    links: [
+      {
+        label: GITHUB,
+        url: "https://github.com/Smejia11/franchise-api",
+      },
+    ],
+  },
+  {
     id: "node-ads-facebook",
     title: "node-ads-facebook",
     kicker: {
