@@ -46,9 +46,6 @@ export interface Experience {
   toVerify?: string[];
 }
 
-const CERTIFICATE_NOTE =
-  "Confirmar que el PDF del certificado laboral es público (Drive: cualquiera con el enlace) y que no expone salario ni número de cédula; no se pudo abrir drive.google.com desde el entorno de revisión.";
-
 export const experience: Experience[] = [
   {
     id: "sistran",
@@ -102,7 +99,6 @@ export const experience: Experience[] = [
         url: "https://www.sistran.com/latam/es/iconnectance/",
       },
     ],
-    toVerify: [CERTIFICATE_NOTE],
   },
   {
     id: "noatec",
@@ -139,7 +135,6 @@ export const experience: Experience[] = [
         url: "https://noatec.co/unidades-de-negocio/noacloud/",
       },
     ],
-    toVerify: [CERTIFICATE_NOTE],
   },
 ];
 
