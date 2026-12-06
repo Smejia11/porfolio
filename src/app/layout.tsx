@@ -1,8 +1,9 @@
 import "./globals.css";
 import type { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "Portafolio",
-  description: "Portafolio personal de Santiago Abound",
+  title: "Santiago Mejia Oquendo · Backend Node.js / NestJS",
+  description:
+    "Ingeniero de desarrollo con más de 5 años en backend Node.js y full stack MERN. Proyectos open source, experiencia y certificaciones.",
   // Logo SM: SVG para navegadores modernos, PNG como respaldo y para iOS.
   icons: {
     icon: [
