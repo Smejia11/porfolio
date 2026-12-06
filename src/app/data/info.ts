@@ -102,6 +102,7 @@ export const experience: Experience[] = [
     // Tecnologías nombradas en los logros.
     technologies: [
       "Node.js",
+      "TypeScript",
       "NestJS",
       "MongoDB",
       "Redis",
@@ -158,6 +159,7 @@ export const experience: Experience[] = [
       "AWS S3",
       "AWS Lambda",
       "Node.js",
+      "TypeScript",
       "React",
     ],
     links: [

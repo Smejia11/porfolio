@@ -242,8 +242,8 @@ export const privateProjects: Project[] = [
       "AWS S3",
       "AWS Lambda",
       "Node.js",
-      "React",
       "TypeScript",
+      "React",
     ],
     links: [
       {
@@ -276,6 +276,7 @@ export const privateProjects: Project[] = [
     ],
     technologies: [
       "Node.js",
+      "TypeScript",
       "NestJS",
       "Express",
       "MongoDB",
@@ -285,7 +286,6 @@ export const privateProjects: Project[] = [
       "Azure",
       "Microservices",
       "React",
-      "TypeScript",
     ],
     links: [
       {
