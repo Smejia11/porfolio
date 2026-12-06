@@ -87,8 +87,8 @@ export const experience: Experience[] = [
         en: "Implemented caching and asynchronous processing solutions using Redis, improving application performance by 40%.",
       },
       {
-        es: "Desarrollé microservicios escalables con Node.js e integré un API Gateway para la gestión centralizada, segura y eficiente de los endpoints. Además, construí interfaces de usuario dinámicas y reutilizables con React.js.",
-        en: "Developed scalable microservices with Node.js and integrated an API Gateway for centralized, secure and efficient endpoint management. I also built dynamic, reusable user interfaces with React.js.",
+        es: "Desarrollé microservicios en Node.js, con imágenes Docker optimizadas, en una plataforma de 14 microservicios sobre Azure Kubernetes Service (AKS), e integré un API Gateway para gestionar los endpoints de forma centralizada y segura. También construí interfaces reutilizables con React.",
+        en: "Developed Node.js microservices, with optimized Docker images, in a 14-microservice platform on Azure Kubernetes Service (AKS), and integrated an API Gateway for centralized, secure endpoint management. I also built reusable React interfaces.",
       },
       {
         es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación; este último con JWT mediante Passport y rutas protegidas con guards de NestJS.",
@@ -96,7 +96,17 @@ export const experience: Experience[] = [
       },
     ],
     // Tecnologías nombradas en los logros.
-    technologies: ["Node.js", "NestJS", "Microservices", "API Gateway", "Redis", "React"],
+    technologies: [
+      "Node.js",
+      "NestJS",
+      "MongoDB",
+      "Redis",
+      "Docker",
+      "Kubernetes (AKS)",
+      "Azure",
+      "API Gateway",
+      "React",
+    ],
     links: [
       {
         label: "iConnectance",
@@ -127,12 +137,25 @@ export const experience: Experience[] = [
         en: "Developed business logic to sync records from vending machines to the cloud (Spring Boot API and Amazon S3), ensuring data consistency in a distributed environment.",
       },
       {
+        es: "Construí el reprocesamiento de la tabla de ventas de MySQL a MongoDB, con lecturas por bloques a ritmo controlado, y una función AWS Lambda en Node.js que totaliza las ventas periódicamente.",
+        en: "Built the reprocessing of the MySQL sales table into MongoDB, with batched reads at a controlled pace, and an AWS Lambda function in Node.js that periodically totals sales.",
+      },
+      {
         es: "Optimicé aplicaciones web mediante técnicas avanzadas como render-as-you-fetch y estrategias de memoization en React.",
         en: "Optimized web applications using advanced techniques such as render-as-you-fetch and memoization strategies in React.",
       },
     ],
     // Stack indicado por el autor.
-    technologies: ["React", "Java", "Spring Boot", "MySQL", "AWS S3"],
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "MongoDB",
+      "AWS S3",
+      "AWS Lambda",
+      "Node.js",
+      "React",
+    ],
     links: [
       {
         label: "Noacloud",

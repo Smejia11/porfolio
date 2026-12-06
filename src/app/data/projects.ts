@@ -226,27 +226,28 @@ export const privateProjects: Project[] = [
     },
     highlights: [
       {
-        es: "Sincronización de imágenes hacia Amazon S3: una tarea periódica en cada máquina de vending sube los registros a una API en Spring Boot, que los sincroniza con S3.",
-        en: "Image sync to Amazon S3: a periodic task on each vending machine uploads the records to a Spring Boot API, which syncs them to S3.",
+        es: "Construí la sincronización de imágenes con Amazon S3: una tarea periódica en cada máquina de vending sube las fotos del usuario que dispensa y del producto dispensado a una API en Spring Boot, que las sincroniza con S3.",
+        en: "Built the image sync to Amazon S3: a periodic task on each vending machine uploads photos of the dispensing user and the dispensed product to a Spring Boot API, which syncs them to S3.",
       },
       {
-        es: "Una API que lee la tabla de ventas de la base de datos relacional (MySQL) y la reprocesa a NoSQL.",
-        en: "An API that reads the sales table from the relational database (MySQL) and reprocesses it into NoSQL.",
+        es: "Construí una API que reprocesa la tabla de ventas de MySQL a MongoDB: lee en bloques, a un ritmo controlado, e inserta cada bloque en MongoDB.",
+        en: "Built an API that reprocesses the MySQL sales table into MongoDB: it reads in batches, at a controlled pace, and inserts each batch into MongoDB.",
       },
       {
-        es: "Una función serverless que calcula periódicamente el total de ventas.",
-        en: "A serverless function that periodically calculates total sales.",
+        es: "Construí una función AWS Lambda en Node.js que calcula periódicamente el total de ventas.",
+        en: "Built an AWS Lambda function in Node.js that periodically calculates total sales.",
       },
     ],
     technologies: [
+      "Java",
       "Spring Boot",
       "MySQL",
-      "NoSQL",
+      "MongoDB",
       "AWS S3",
-      "Serverless",
+      "AWS Lambda",
+      "Node.js",
       "React",
       "TypeScript",
-      "Node.js",
     ],
     links: [
       {
@@ -267,18 +268,32 @@ export const privateProjects: Project[] = [
       es: "Plataforma omnicanal y configurable de portales de autogestión. Acelera y potencia las transacciones entre compañías de seguros, productores, asegurados y otras entidades del sector asegurador.",
       en: "Omnichannel, configurable self-service portal platform. It speeds up and strengthens transactions between insurance companies, brokers, policyholders and other entities in the insurance sector.",
     },
+    highlights: [
+      {
+        es: "Desarrollé APIs y sus imágenes Docker optimizadas en una plataforma de 14 microservicios desplegada en Azure Kubernetes Service (AKS).",
+        en: "Developed APIs and their optimized Docker images in a 14-microservice platform deployed on Azure Kubernetes Service (AKS).",
+      },
+      {
+        es: "Las cotizaciones, emisiones y pólizas se guardan en MongoDB, y una API integradora las sincroniza con el core asegurador SISE.",
+        en: "Quotes, policy issuances and policies are stored in MongoDB, and an integration API syncs them with the SISE insurance core.",
+      },
+      {
+        es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación (JWT con Passport y guards).",
+        en: "Migrated the logging, events and authentication services from Express to NestJS (JWT with Passport and guards).",
+      },
+    ],
     technologies: [
-      "React",
-      "TypeScript",
       "Node.js",
       "NestJS",
       "Express",
-      "Azure",
-      "Docker",
-      "Kubernetes",
-      "Redis",
       "MongoDB",
+      "Redis",
+      "Docker",
+      "Kubernetes (AKS)",
+      "Azure",
       "Microservices",
+      "React",
+      "TypeScript",
     ],
     links: [
       {
