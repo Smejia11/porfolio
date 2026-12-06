@@ -122,9 +122,6 @@ export const openSourceProjects: Project[] = [
         url: "https://github.com/Smejia11/business-date-api",
       },
     ],
-    toVerify: [
-      "Confirmar que https://business-date-api.vercel.app responde (es la homepage del repo y el último despliegue a Production terminó en success, pero vercel.app no se pudo abrir desde el entorno de revisión).",
-    ],
   },
   {
     id: "node-ads-facebook",
