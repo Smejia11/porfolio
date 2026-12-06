@@ -14,6 +14,12 @@ export const ui = {
   experience: {
     title: { es: "Experiencia laboral", en: "Work experience" },
     downloadCv: { es: "Descargar CV", en: "Download CV" },
+    intro: {
+      es: "Cada rol enlaza a su certificado laboral.",
+      en: "Each role links to its employment certificate.",
+    },
+    certificate: { es: "Certificado laboral", en: "Employment certificate" },
+    highlights: { es: "Logros", en: "Highlights" },
     verifyLinkedIn: {
       es: "Verificar experiencia en LinkedIn",
       en: "Verify experience on LinkedIn",

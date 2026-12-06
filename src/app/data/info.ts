@@ -25,86 +25,120 @@ of solutions on both the frontend and the backend.`,
     "https://avatars.githubusercontent.com/u/146378532?s=400&u=b663b545c885854967531c4fe51cf522abdfa085&v=4",
 };
 
+export interface ExperienceRole {
+  title: Localized;
+  employer: Localized;
+  period: Localized;
+  certificateUrl?: string;
+}
+
+// Una tarjeta por empresa. Los logros (`highlights`) son de la empresa,
+// no de un rol concreto.
 export interface Experience {
   id: string;
-  date: Localized;
-  position: Localized;
-  items: Localized[];
-  image: string;
   company: string;
+  period: Localized;
+  roles: ExperienceRole[];
   description: Localized;
+  highlights: Localized[];
+  technologies: string[];
   links: { label: string; url: string }[];
+  toVerify?: string[];
 }
+
+const CERTIFICATE_NOTE =
+  "Confirmar que el PDF del certificado laboral es público (Drive: cualquiera con el enlace) y que no expone salario ni número de cédula; no se pudo abrir drive.google.com desde el entorno de revisión.";
 
 export const experience: Experience[] = [
   {
-    id: "noatec",
-    date: { es: "Julio 2021 – Enero 2023", en: "July 2021 – January 2023" },
-    position: { es: "INGENIERO I+D", en: "R&D ENGINEER" },
-    items: [
-      {
-        es: `-Desarrollé lógica de negocio para resolver problemas de sincronización de registros en
-la nube, garantizando la consistencia de datos en entornos distribuidos.`,
-        en: `-Developed business logic to solve cloud record synchronization problems, ensuring
-data consistency in distributed environments.`,
-      },
-      {
-        es: `-Optimicé aplicaciones web mediante técnicas avanzadas como render-as-you-fetch y estrategias de memoization
-en React.`,
-        en: `-Optimized web applications using advanced techniques such as render-as-you-fetch and memoization
-strategies in React.`,
-      },
-    ],
-    image: "/noatec.svg",
-    company: "Noatec S.A.S.",
-    description: {
-      es: `Noatec es una empresa que desarrolla soluciones tecnológicas para la industria del vending con productos en SmartVending, SmartLogistics, SmartDevices y PCBA.`,
-      en: `Noatec is a company that develops technology solutions for the vending industry, with products in SmartVending, SmartLogistics, SmartDevices and PCBA.`,
-    },
-    links: [
-      {
-        label: "Noacloud",
-        url: "https://noatec.co/unidades-de-negocio/noacloud/",
-      },
-    ],
-  },
-  {
     id: "sistran",
-    date: { es: "Enero 2023 - Actualidad", en: "January 2023 – Present" },
-    position: { es: "INGENIERO DESARROLLO", en: "DEVELOPMENT ENGINEER" },
-    items: [
+    company: "Sistran",
+    period: { es: "Enero 2023 – octubre 2026", en: "January 2023 – October 2026" },
+    roles: [
       {
-        es: `-Contribuí a la mejora de la estabilidad y el rendimiento de la aplicación, soportando un incremento de más de
-4,000 usuarios en seis meses sin comprometer la calidad`,
-        en: `-Contributed to improving the application's stability and performance, supporting growth of more than
-4,000 users in six months without compromising quality.`,
+        title: { es: "Ingeniero de Desarrollo SR", en: "Senior Development Engineer" },
+        employer: { es: "Sistran Colombia S.A.", en: "Sistran Colombia S.A." },
+        period: { es: "Enero 2024 – octubre 2026", en: "January 2024 – October 2026" },
+        certificateUrl:
+          "https://drive.google.com/file/d/1tFTAq_V5b73AMbv03wW3sBNo-Masllgd",
       },
       {
-        es: `-Implementé soluciones de caché y procesamiento asíncrono utilizando Redis, mejorando el rendimiento de
-la aplicación en un 40%.`,
-        en: `-Implemented caching and asynchronous processing solutions using Redis, improving application
-performance by 40%.`,
-      },
-      {
-        es: `-Desarrollé microservicios escalables con Node.js e integré un API Gateway para la gestión
-centralizada, segura y eficiente de los endpoints. Además, construí interfaces de usuario dinámicas y reutilizables
-con React.js.`,
-        en: `-Developed scalable microservices with Node.js and integrated an API Gateway for centralized, secure
-and efficient endpoint management. I also built dynamic, reusable user interfaces with React.js.`,
+        title: {
+          es: "Ingeniero de Desarrollo Full Stack",
+          en: "Full Stack Development Engineer",
+        },
+        employer: {
+          es: "Sumitemp, en misión en Sistran",
+          en: "Sumitemp, on assignment at Sistran",
+        },
+        period: { es: "Enero 2023 – enero 2024", en: "January 2023 – January 2024" },
+        certificateUrl:
+          "https://drive.google.com/file/d/1cPU_8uxlMo-a9p1kipRYSwUE-gAcOche",
       },
     ],
-    image: "/noatec.svg",
-    company: "Sistran Andina",
     description: {
-      es: `SISTRAN es una empresa que ofrece soluciones de software y consultoría para compañías de seguros de todo el mundo.`,
-      en: `SISTRAN is a company that provides software solutions and consulting for insurance companies worldwide.`,
+      es: "SISTRAN es una empresa que ofrece soluciones de software y consultoría para compañías de seguros de todo el mundo.",
+      en: "SISTRAN is a company that provides software solutions and consulting for insurance companies worldwide.",
     },
+    highlights: [
+      {
+        es: "Contribuí a la mejora de la estabilidad y el rendimiento de la aplicación, soportando un incremento de más de 4,000 usuarios en seis meses sin comprometer la calidad.",
+        en: "Contributed to improving the application's stability and performance, supporting growth of more than 4,000 users in six months without compromising quality.",
+      },
+      {
+        es: "Implementé soluciones de caché y procesamiento asíncrono utilizando Redis, mejorando el rendimiento de la aplicación en un 40%.",
+        en: "Implemented caching and asynchronous processing solutions using Redis, improving application performance by 40%.",
+      },
+      {
+        es: "Desarrollé microservicios escalables con Node.js e integré un API Gateway para la gestión centralizada, segura y eficiente de los endpoints. Además, construí interfaces de usuario dinámicas y reutilizables con React.js.",
+        en: "Developed scalable microservices with Node.js and integrated an API Gateway for centralized, secure and efficient endpoint management. I also built dynamic, reusable user interfaces with React.js.",
+      },
+    ],
+    // Solo tecnologías nombradas en los logros.
+    technologies: ["Node.js", "Microservices", "API Gateway", "Redis", "React"],
     links: [
       {
         label: "iConnectance",
         url: "https://www.sistran.com/latam/es/iconnectance/",
       },
     ],
+    toVerify: [CERTIFICATE_NOTE],
+  },
+  {
+    id: "noatec",
+    company: "Noatec S.A.S.",
+    period: { es: "Julio 2021 – enero 2023", en: "July 2021 – January 2023" },
+    roles: [
+      {
+        title: { es: "Ingeniero Senior I+D", en: "Senior R&D Engineer" },
+        employer: { es: "Noatec S.A.S.", en: "Noatec S.A.S." },
+        period: { es: "Julio 2021 – enero 2023", en: "July 2021 – January 2023" },
+        certificateUrl:
+          "https://drive.google.com/file/d/1GtxLUl9yi5j6hvWv87xIFa_jwrLyUIyV",
+      },
+    ],
+    description: {
+      es: "Noatec es una empresa que desarrolla soluciones tecnológicas para la industria del vending con productos en SmartVending, SmartLogistics, SmartDevices y PCBA.",
+      en: "Noatec is a company that develops technology solutions for the vending industry, with products in SmartVending, SmartLogistics, SmartDevices and PCBA.",
+    },
+    highlights: [
+      {
+        es: "Desarrollé lógica de negocio para resolver problemas de sincronización de registros en la nube, garantizando la consistencia de datos en entornos distribuidos.",
+        en: "Developed business logic to solve cloud record synchronization problems, ensuring data consistency in distributed environments.",
+      },
+      {
+        es: "Optimicé aplicaciones web mediante técnicas avanzadas como render-as-you-fetch y estrategias de memoization en React.",
+        en: "Optimized web applications using advanced techniques such as render-as-you-fetch and memoization strategies in React.",
+      },
+    ],
+    technologies: ["React"],
+    links: [
+      {
+        label: "Noacloud",
+        url: "https://noatec.co/unidades-de-negocio/noacloud/",
+      },
+    ],
+    toVerify: [CERTIFICATE_NOTE],
   },
 ];
 
