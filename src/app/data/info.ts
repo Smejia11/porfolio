@@ -4,22 +4,22 @@ export const aboundMe: {
   description: Localized;
   name: string;
   title: Localized;
+  /** Versión corta del título para la barra de navegación. */
+  shortTitle: Localized;
   srcImage: string;
 } = {
   description: {
-    es: `Ingeniero Full Stack con más de 5 años de experiencia participando activamente en equipos de desarrollo
-e investigación en empresas como Noatec S.A.S. y Sistran Andina. A lo largo de este tiempo, he asumido
-distintos roles en el ciclo de vida de los proyectos, aportando en el diseño, desarrollo e implementación
-de soluciones tanto en el frontend como en el backend.`,
-    en: `Full Stack Engineer with more than 5 years of experience actively participating in development
-and research teams at companies such as Noatec S.A.S. and Sistran Andina. Over this time, I have taken on
-different roles across the project lifecycle, contributing to the design, development and implementation
-of solutions on both the frontend and the backend.`,
+    es: "Más de 5 años construyendo backends con Node.js/NestJS y Java/Spring Boot: integraciones resilientes con el core asegurador SISE, microservicios en Kubernetes (AKS) y procesos de datos en AWS. He corregido hallazgos de pentesting (OWASP Top 10) y también trabajo el frontend con React.",
+    en: "More than 5 years building backends with Node.js/NestJS and Java/Spring Boot: resilient integrations with the SISE insurance core, microservices on Kubernetes (AKS) and data processes on AWS. I have fixed penetration-test findings (OWASP Top 10) and also work on the frontend with React.",
   },
   name: "Santiago Mejia Oquendo",
   title: {
-    es: "Ingeniero de Desarrollo Full Stack",
-    en: "Full Stack Development Engineer",
+    es: "Ingeniero de Desarrollo Senior · Backend Node.js / NestJS",
+    en: "Senior Development Engineer · Backend Node.js / NestJS",
+  },
+  shortTitle: {
+    es: "Backend · Node.js / NestJS",
+    en: "Backend · Node.js / NestJS",
   },
   srcImage:
     "https://avatars.githubusercontent.com/u/146378532?s=400&u=b663b545c885854967531c4fe51cf522abdfa085&v=4",
@@ -83,8 +83,8 @@ export const experience: Experience[] = [
         en: "Built the integration API that syncs the quotes, policy issuances and policies stored in MongoDB with the SISE insurance core, with error-handling policies and retries with exponential backoff.",
       },
       {
-        es: "Desarrollé microservicios en Node.js, con imágenes Docker optimizadas, en una plataforma de 14 microservicios sobre Azure Kubernetes Service (AKS), e integré un API Gateway con circuit breaker para gestionar los endpoints de forma centralizada y segura. También construí interfaces reutilizables con React.",
-        en: "Developed Node.js microservices, with optimized Docker images, in a 14-microservice platform on Azure Kubernetes Service (AKS), and integrated an API Gateway with a circuit breaker for centralized, secure endpoint management. I also built reusable React interfaces.",
+        es: "Desarrollé microservicios en Node.js, con imágenes Docker optimizadas, en una plataforma de 14 microservicios sobre Azure Kubernetes Service (AKS), e integré un API Gateway con circuit breaker para gestionar los endpoints de forma centralizada y segura.",
+        en: "Developed Node.js microservices, with optimized Docker images, in a 14-microservice platform on Azure Kubernetes Service (AKS), and integrated an API Gateway with a circuit breaker for centralized, secure endpoint management.",
       },
       {
         es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación; este último con JWT mediante Passport y rutas protegidas con guards de NestJS.",
@@ -97,10 +97,6 @@ export const experience: Experience[] = [
       {
         es: "Implementé soluciones de caché y procesamiento asíncrono utilizando Redis, mejorando el rendimiento de la aplicación en un 40%.",
         en: "Implemented caching and asynchronous processing solutions using Redis, improving application performance by 40%.",
-      },
-      {
-        es: "Contribuí a la mejora de la estabilidad y el rendimiento de la aplicación, soportando un incremento de más de 4,000 usuarios en seis meses sin comprometer la calidad.",
-        en: "Contributed to improving the application's stability and performance, supporting growth of more than 4,000 users in six months without compromising quality.",
       },
     ],
     // Tecnologías nombradas en los logros.
@@ -141,8 +137,8 @@ export const experience: Experience[] = [
     },
     highlights: [
       {
-        es: "Desarrollé lógica de negocio para sincronizar registros desde las máquinas de vending hacia la nube (API en Spring Boot y Amazon S3), con manejo de errores y reintentos con backoff exponencial, garantizando la consistencia de datos en un entorno distribuido.",
-        en: "Developed business logic to sync records from vending machines to the cloud (Spring Boot API and Amazon S3), with error handling and retries with exponential backoff, ensuring data consistency in a distributed environment.",
+        es: "Construí la sincronización de fotos (del usuario que dispensa y del producto dispensado) desde las máquinas de vending hacia Amazon S3: una tarea periódica envía los registros a una API en Spring Boot, con manejo de errores y reintentos con backoff exponencial.",
+        en: "Built the photo sync (of the dispensing user and the dispensed product) from vending machines to Amazon S3: a periodic task sends the records to a Spring Boot API, with error handling and retries with exponential backoff.",
       },
       {
         es: "Construí el reprocesamiento de la tabla de ventas de MySQL a MongoDB, con lecturas por bloques a ritmo controlado, y una función AWS Lambda en Node.js que totaliza las ventas periódicamente.",
