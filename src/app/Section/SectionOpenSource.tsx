@@ -22,7 +22,7 @@ function SectionOpenSource() {
         title={achievementsCopy.openSourceTitle[lang]}
         intro={achievementsCopy.openSourceIntro[lang]}
       />
-      <div className="grid w-full max-w-screen-xl grid-cols-1 gap-6 lg:grid-cols-3">
+      <div className="grid w-full max-w-screen-xl grid-cols-1 gap-6 lg:grid-cols-2">
         {openSourceProjects.map((project) => (
           <OpenSourceCard key={project.id} project={project} lang={lang} />
         ))}

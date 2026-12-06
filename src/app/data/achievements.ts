@@ -165,6 +165,50 @@ export const openSourceProjects: OpenSourceProject[] = [
     ],
   },
   {
+    id: "business-date-api",
+    title: "business-date-api",
+    kicker: { es: "API REST · NestJS", en: "REST API · NestJS" },
+    summary: {
+      es: "API en NestJS que calcula fechas hábiles en Colombia: suma días u horas laborales a una fecha UTC teniendo en cuenta fines de semana, festivos colombianos y la zona horaria America/Bogota.",
+      en: "NestJS API that calculates business dates in Colombia: adds working days or hours to a UTC date, accounting for weekends, Colombian public holidays and the America/Bogota time zone.",
+    },
+    highlights: [
+      {
+        es: "Capas de dominio, aplicación e infraestructura; el controlador depende de un servicio abstracto que inyecta Nest.",
+        en: "Domain, application and infrastructure layers; the controller depends on an abstract service injected by Nest.",
+      },
+      {
+        es: "Validación con class-validator y ValidationPipe (whitelist, límites de días y horas) y errores 400 con formato uniforme.",
+        en: "Validation with class-validator and ValidationPipe (whitelist, limits on days and hours) and uniform 400 errors.",
+      },
+      {
+        es: "Helmet con CSP, rate limiting con @nestjs/throttler, logs con pino y documentación OpenAPI con Swagger.",
+        en: "Helmet with CSP, rate limiting with @nestjs/throttler, logging with pino and OpenAPI docs with Swagger.",
+      },
+      {
+        es: "Pruebas unitarias y e2e con Jest y Supertest.",
+        en: "Unit and e2e tests with Jest and Supertest.",
+      },
+    ],
+    technologies: [
+      "NestJS 11",
+      "TypeScript",
+      "Luxon",
+      "date-holidays",
+      "Swagger",
+      "Jest",
+    ],
+    links: [
+      {
+        label: { es: "GitHub", en: "GitHub" },
+        url: "https://github.com/Smejia11/business-date-api",
+      },
+    ],
+    toVerify: [
+      "El repo tiene vercel.json: si está desplegada, añadir la URL de la demo o de /api/docs.",
+    ],
+  },
+  {
     id: "node-ads-facebook",
     title: "node-ads-facebook",
     kicker: {
