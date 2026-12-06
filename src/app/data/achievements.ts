@@ -178,8 +178,8 @@ export const openSourceProjects: OpenSourceProject[] = [
         en: "Helmet with CSP, rate limiting with @nestjs/throttler, logging with pino and OpenAPI docs with Swagger.",
       },
       {
-        es: "Pruebas unitarias y e2e con Jest y Supertest.",
-        en: "Unit and e2e tests with Jest and Supertest.",
+        es: "Pruebas unitarias con Jest.",
+        en: "Unit tests with Jest.",
       },
     ],
     technologies: [
@@ -192,12 +192,16 @@ export const openSourceProjects: OpenSourceProject[] = [
     ],
     links: [
       {
+        label: { es: "Demo (Swagger)", en: "Demo (Swagger)" },
+        url: "https://business-date-api.vercel.app",
+      },
+      {
         label: { es: "GitHub", en: "GitHub" },
         url: "https://github.com/Smejia11/business-date-api",
       },
     ],
     toVerify: [
-      "El repo tiene vercel.json: si está desplegada, añadir la URL de la demo o de /api/docs.",
+      "Confirmar que https://business-date-api.vercel.app responde (es la homepage del repo y el último despliegue a Production terminó en success, pero vercel.app no se pudo abrir desde el entorno de revisión).",
     ],
   },
   {
