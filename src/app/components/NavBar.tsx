@@ -34,7 +34,7 @@ export function NavbarSimple(): ReactNode {
           <div>
             <Typography variant="h6">{aboundMe.name}</Typography>
             <Typography variant="small" color="gray" className="font-normal">
-              {aboundMe.title[lang]}
+              {aboundMe.shortTitle[lang]}
             </Typography>
           </div>
         </div>

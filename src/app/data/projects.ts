@@ -124,6 +124,40 @@ export const openSourceProjects: Project[] = [
     ],
   },
   {
+    id: "franchise-api",
+    title: "franchise-api",
+    kicker: { es: "API REST · Spring Boot", en: "REST API · Spring Boot" },
+    summary: {
+      es: "API REST versionada (/v1) para gestionar franquicias, sucursales y productos con su stock, y consultar el producto con más stock de cada sucursal.",
+      en: "Versioned REST API (/v1) to manage franchises, branches and products with their stock, and to query the product with the most stock in each branch.",
+    },
+    highlights: [
+      {
+        es: "Actualizaciones atómicas sobre documentos anidados en MongoDB con MongoTemplate y arrayFilters (sucursal → producto).",
+        en: "Atomic updates on nested MongoDB documents with MongoTemplate and arrayFilters (branch → product).",
+      },
+      {
+        es: "Nombres únicos por nivel (409), Bean Validation (400) y 404 que indican qué falta, con un formato de error uniforme.",
+        en: "Unique names per level (409), Bean Validation (400) and 404s that say what is missing, with a uniform error format.",
+      },
+      {
+        es: "Pruebas de integración contra MongoDB real con Testcontainers y pruebas del controlador con @WebMvcTest, en GitHub Actions.",
+        en: "Integration tests against a real MongoDB with Testcontainers and controller tests with @WebMvcTest, on GitHub Actions.",
+      },
+      {
+        es: "Docker Compose levanta la API y MongoDB sin configuración adicional.",
+        en: "Docker Compose starts the API and MongoDB with no extra configuration.",
+      },
+    ],
+    technologies: ["Java 21", "Spring Boot 4", "MongoDB", "Docker", "Testcontainers"],
+    links: [
+      {
+        label: GITHUB,
+        url: "https://github.com/Smejia11/franchise-api",
+      },
+    ],
+  },
+  {
     id: "node-ads-facebook",
     title: "node-ads-facebook",
     kicker: {
@@ -226,16 +260,12 @@ export const privateProjects: Project[] = [
     },
     highlights: [
       {
-        es: "Construí la sincronización de imágenes con Amazon S3: una tarea periódica en cada máquina de vending sube las fotos del usuario que dispensa y del producto dispensado a una API en Spring Boot, que las sincroniza con S3, con reintentos con backoff exponencial ante fallos.",
-        en: "Built the image sync to Amazon S3: a periodic task on each vending machine uploads photos of the dispensing user and the dispensed product to a Spring Boot API, which syncs them to S3, retrying with exponential backoff on failure.",
+        es: "Las máquinas de vending sincronizan periódicamente fotos de usuarios y productos con Amazon S3 a través de una API en Spring Boot.",
+        en: "Vending machines periodically sync user and product photos to Amazon S3 through a Spring Boot API.",
       },
       {
-        es: "Construí una API que reprocesa la tabla de ventas de MySQL a MongoDB: lee en bloques, a un ritmo controlado, e inserta cada bloque en MongoDB.",
-        en: "Built an API that reprocesses the MySQL sales table into MongoDB: it reads in batches, at a controlled pace, and inserts each batch into MongoDB.",
-      },
-      {
-        es: "Construí una función AWS Lambda en Node.js que calcula periódicamente el total de ventas.",
-        en: "Built an AWS Lambda function in Node.js that periodically calculates total sales.",
+        es: "Las ventas se reprocesan de MySQL a MongoDB, y una función AWS Lambda calcula los totales.",
+        en: "Sales are reprocessed from MySQL into MongoDB, and an AWS Lambda function computes the totals.",
       },
     ],
     technologies: [
@@ -246,8 +276,8 @@ export const privateProjects: Project[] = [
       "AWS S3",
       "AWS Lambda",
       "Node.js",
-      "React",
       "TypeScript",
+      "React",
     ],
     links: [
       {
@@ -270,20 +300,17 @@ export const privateProjects: Project[] = [
     },
     highlights: [
       {
-        es: "Desarrollé APIs y sus imágenes Docker optimizadas en una plataforma de 14 microservicios desplegada en Azure Kubernetes Service (AKS).",
-        en: "Developed APIs and their optimized Docker images in a 14-microservice platform deployed on Azure Kubernetes Service (AKS).",
+        es: "14 microservicios en Node.js y NestJS, desplegados con Docker en Azure Kubernetes Service (AKS) detrás de un API Gateway con circuit breaker.",
+        en: "14 Node.js and NestJS microservices, deployed with Docker on Azure Kubernetes Service (AKS) behind an API Gateway with a circuit breaker.",
       },
       {
-        es: "Construí la API integradora que sincroniza con el core asegurador SISE las cotizaciones, emisiones y pólizas guardadas en MongoDB, con manejo de errores y reintentos con backoff exponencial.",
-        en: "Built the integration API that syncs the quotes, policy issuances and policies stored in MongoDB with the SISE insurance core, with error handling and retries with exponential backoff.",
-      },
-      {
-        es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación (JWT con Passport y guards).",
-        en: "Migrated the logging, events and authentication services from Express to NestJS (JWT with Passport and guards).",
+        es: "Cotizaciones, emisiones y pólizas en MongoDB, sincronizadas con el core asegurador SISE mediante una API integradora.",
+        en: "Quotes, policy issuances and policies in MongoDB, synced with the SISE insurance core through an integration API.",
       },
     ],
     technologies: [
       "Node.js",
+      "TypeScript",
       "NestJS",
       "Express",
       "MongoDB",
@@ -293,7 +320,6 @@ export const privateProjects: Project[] = [
       "Azure",
       "Microservices",
       "React",
-      "TypeScript",
     ],
     links: [
       {
