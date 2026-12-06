@@ -10,27 +10,25 @@ import { useEffect } from "react";
 import SectionExperian from "./Section/SectionExperian";
 import SectionProjects from "./Section/SectionProjects";
 import { FooterWithLogo } from "./components/Footer";
-import SectionOpenSource from "./Section/SectionOpenSource";
 import SectionCertifications from "./Section/SectionCertifications";
-import { AchievementsLangProvider } from "./context/achievementsLangContext";
+import { LangProvider } from "./context/langContext";
 
 export default function Home() {
   useEffect(() => {
     AOS.init();
   }, []);
   return (
-    <SectionProvider>
-      <NavbarSimple />
-      <SectionHome />
-      <SectionExperian />
-      <SectionProjects />
-      <AchievementsLangProvider>
-        <SectionOpenSource />
+    <LangProvider>
+      <SectionProvider>
+        <NavbarSimple />
+        <SectionHome />
+        <SectionExperian />
+        <SectionProjects />
         <SectionCertifications />
-      </AchievementsLangProvider>
-      <SectionContactUs />
-      <FooterWithLogo />
-      <FabButton />
-    </SectionProvider>
+        <SectionContactUs />
+        <FooterWithLogo />
+        <FabButton />
+      </SectionProvider>
+    </LangProvider>
   );
 }

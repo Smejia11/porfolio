@@ -1,19 +1,17 @@
-import { CodeBracketIcon } from "@heroicons/react/24/outline";
+import { CodeBracketIcon, LockClosedIcon } from "@heroicons/react/24/outline";
 import { Card, CardBody, Chip, Typography } from "@material-tailwind/react";
 import { memo } from "react";
-import {
-  achievementsCopy,
-  type Lang,
-  type OpenSourceProject,
-} from "@/app/data/achievements";
+import type { Project } from "@/app/data/projects";
+import type { Lang } from "@/app/i18n/types";
+import { ui } from "@/app/i18n/ui";
 import { ExternalLink } from "./ExternalLink";
 import { VerifyMark } from "./VerifyMark";
 
-function OpenSourceCard({
+function ProjectCard({
   project,
   lang,
 }: {
-  project: OpenSourceProject;
+  project: Project;
   lang: Lang;
 }) {
   const {
@@ -26,8 +24,10 @@ function OpenSourceCard({
     technologies,
     links,
     featured,
+    isPrivate,
     toVerify,
   } = project;
+  const KickerIcon = isPrivate ? LockClosedIcon : CodeBracketIcon;
 
   const details = (
     <>
@@ -37,7 +37,7 @@ function OpenSourceCard({
             variant="small"
             className="mb-1 font-semibold uppercase tracking-wide text-blue-gray-500"
           >
-            {achievementsCopy.install[lang]}
+            {ui.projects.install[lang]}
           </Typography>
           <pre className="overflow-x-auto rounded-lg bg-[#0b1a33] px-4 py-3 text-sm text-cyan-200">
             <code>{install}</code>
@@ -78,11 +78,14 @@ function OpenSourceCard({
         <div>
           <div className="mb-4 flex flex-wrap items-center gap-2">
             <span className="flex items-center gap-2">
-              <CodeBracketIcon className="h-6 w-6 shrink-0 text-blue-gray-700" />
+              <KickerIcon className="h-6 w-6 shrink-0 text-blue-gray-700" />
               <Typography variant="h6" color="gray" className="uppercase">
                 {kicker[lang]}
               </Typography>
             </span>
+            {isPrivate ? (
+              <Chip color="red" size="sm" value={ui.projects.privateChip[lang]} />
+            ) : null}
             {meta?.map((item) => (
               <Chip key={item} variant="outlined" size="sm" value={item} />
             ))}
@@ -98,11 +101,13 @@ function OpenSourceCard({
             {summary[lang]}
           </Typography>
 
-          <ul className="mb-6 list-disc space-y-1 pl-5 text-sm text-gray-700">
-            {highlights.map((item) => (
-              <li key={item.en}>{item[lang]}</li>
-            ))}
-          </ul>
+          {highlights?.length ? (
+            <ul className="mb-6 list-disc space-y-1 pl-5 text-sm text-gray-700">
+              {highlights.map((item) => (
+                <li key={item.en}>{item[lang]}</li>
+              ))}
+            </ul>
+          ) : null}
         </div>
         {featured ? (
           <div className="flex flex-col lg:border-l lg:border-blue-gray-50 lg:pl-10 lg:pt-10">
@@ -116,4 +121,4 @@ function OpenSourceCard({
   );
 }
 
-export default memo(OpenSourceCard);
+export default memo(ProjectCard);

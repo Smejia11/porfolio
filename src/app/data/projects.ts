@@ -1,109 +1,31 @@
-// Datos de las secciones "Certificaciones" y "Proyectos open source".
-// Bilingüe (es/en). Solo datos aportados por el autor o comprobados en el
-// código/README de cada repo y en el registro de npm.
-//
-// `toVerify`: notas para el autor sobre datos que no se pudieron comprobar.
-// Mientras exista, la tarjeta muestra la marca [VERIFICAR]. Borra la entrada
-// cuando hayas confirmado el dato.
+import type { Localized } from "../i18n/types";
 
-export type Lang = "es" | "en";
-export type Localized = Record<Lang, string>;
-
-export interface Certification {
-  id: string;
-  title: string;
-  code?: string;
-  issuer: string;
-  platform: string;
-  verifyUrl: string;
-  date?: Localized;
-  appliedIn?: { label: string; url: string };
-  toVerify?: string[];
-}
-
+// Proyectos de la sección "Proyectos": open source y privados.
+// `toVerify`: notas para el autor sobre datos sin confirmar. Mientras exista,
+// la tarjeta muestra [VERIFICAR].
 export interface ProjectLink {
   label: Localized;
   url: string;
 }
 
-export interface OpenSourceProject {
+export interface Project {
   id: string;
   title: string;
   kicker: Localized;
   summary: Localized;
-  highlights: Localized[];
+  highlights?: Localized[];
   install?: string;
   meta?: string[];
   technologies: string[];
   links: ProjectLink[];
   featured?: boolean;
+  isPrivate?: boolean;
   toVerify?: string[];
 }
 
-export const achievementsCopy = {
-  certificationsTitle: { es: "Certificaciones", en: "Certifications" },
-  certificationsIntro: {
-    es: "Credenciales con enlace de verificación pública.",
-    en: "Credentials with a public verification link.",
-  },
-  openSourceTitle: { es: "Proyectos open source", en: "Open-source projects" },
-  openSourceIntro: {
-    es: "Código público, con README y pruebas en cada repositorio.",
-    en: "Public code, with a README and tests in each repository.",
-  },
-  issuedBy: { es: "Emitido por", en: "Issued by" },
-  verify: { es: "Verificar en", en: "Verify on" },
-  appliedIn: { es: "Aplicado en", en: "Applied in" },
-  install: { es: "Instalación", en: "Install" },
-  bannerAlt: {
-    es: "Banner de Santiago Mejía, Software Engineer y Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), con los certificados de The Linux Foundation LFD121 Developing Secure Software y LFD122 Understanding the OWASP Top 10 Security Threats.",
-    en: "Banner of Santiago Mejía, Software Engineer and Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), showing The Linux Foundation certificates LFD121 Developing Secure Software and LFD122 Understanding the OWASP Top 10 Security Threats.",
-  },
-  langLabel: { es: "Idioma", en: "Language" },
-  toVerify: "[VERIFICAR]",
-} satisfies Record<string, Localized | string>;
+const GITHUB = { es: "GitHub", en: "GitHub" };
 
-const LIBRARY_REPO = "https://github.com/Smejia11/express-validator-regex-timeout-sm";
-
-export const certifications: Certification[] = [
-  {
-    id: "lfd121",
-    title: "Developing Secure Software",
-    code: "LFD121",
-    issuer: "The Linux Foundation",
-    platform: "Credly",
-    verifyUrl:
-      "https://www.credly.com/badges/16304419-2905-4ae0-9e90-41a13f04fdae/public_url",
-    // El README de la librería declara que sigue las prácticas de este curso.
-    appliedIn: {
-      label: "express-validator-regex-timeout-sm",
-      url: `${LIBRARY_REPO}#security-practices-of-this-project`,
-    },
-    date: { es: "Dic. 2026", en: "Dec 2026" },
-  },
-  {
-    id: "skf100",
-    title: "Understanding the OWASP® Top 10 Security Threats",
-    // Código según Credly. El banner muestra "LFD122".
-    code: "SKF100",
-    issuer: "The Linux Foundation",
-    platform: "Credly",
-    verifyUrl:
-      "https://www.credly.com/badges/c30b0619-1505-4058-855f-9bcacf6e04e6/public_url",
-    date: { es: "Nov. 2026", en: "Nov 2026" },
-  },
-  {
-    id: "ai-fluency",
-    title: "AI Fluency: Framework and foundations",
-    issuer: "Anthropic",
-    platform: "Claude Academy",
-    verifyUrl:
-      "https://academy.claude.com/verify/31beda3a9e91e370228f774cced4849d",
-    date: { es: "Dic. 2026", en: "Dec 2026" },
-  },
-];
-
-export const openSourceProjects: OpenSourceProject[] = [
+export const openSourceProjects: Project[] = [
   {
     id: "express-validator-regex-timeout-sm",
     featured: true,
@@ -149,7 +71,7 @@ export const openSourceProjects: OpenSourceProject[] = [
         label: { es: "Página del proyecto", en: "Project page" },
         url: "https://smejia11.github.io/express-validator-regex-timeout-sm-page/",
       },
-      { label: { es: "GitHub", en: "GitHub" }, url: LIBRARY_REPO },
+      { label: GITHUB, url: "https://github.com/Smejia11/express-validator-regex-timeout-sm" },
       {
         label: { es: "npm", en: "npm" },
         url: "https://www.npmjs.com/package/express-validator-regex-timeout-sm",
@@ -196,7 +118,7 @@ export const openSourceProjects: OpenSourceProject[] = [
         url: "https://business-date-api.vercel.app",
       },
       {
-        label: { es: "GitHub", en: "GitHub" },
+        label: GITHUB,
         url: "https://github.com/Smejia11/business-date-api",
       },
     ],
@@ -232,8 +154,123 @@ export const openSourceProjects: OpenSourceProject[] = [
     technologies: ["Node.js 22", "TypeScript", "Meta Marketing API", "pnpm"],
     links: [
       {
-        label: { es: "GitHub", en: "GitHub" },
+        label: GITHUB,
         url: "https://github.com/Smejia11/node-ads-facebook",
+      },
+    ],
+  },
+  {
+    id: "queue-api",
+    title: "QueueApi",
+    kicker: { es: "API · Colas", en: "API · Queues" },
+    summary: {
+      es: "API para crear colas basadas en BullMQ y Express.",
+      en: "API to create queues based on BullMQ and Express.",
+    },
+    technologies: ["TypeScript", "Node.js", "Express", "Redis", "BullMQ"],
+    links: [{ label: GITHUB, url: "https://github.com/Smejia11/QueueApi" }],
+  },
+  {
+    id: "fetch-custom",
+    title: "FetchCustom",
+    kicker: { es: "Utilidad · HTTP", en: "Utility · HTTP" },
+    summary: {
+      es: "Contenedor liviano para la API nativa fetch en Node.js, que añade funcionalidad para manejar solicitudes y respuestas HTTP mediante el patrón resolver.",
+      en: "Lightweight wrapper for the native fetch API in Node.js that adds functionality to handle HTTP requests and responses using the resolver pattern.",
+    },
+    technologies: ["TypeScript", "Node.js"],
+    links: [{ label: GITHUB, url: "https://github.com/Smejia11/FetchCustom" }],
+  },
+  {
+    id: "paginate-custom",
+    title: "paginate-custom",
+    kicker: { es: "Librería · Paginación", en: "Library · Pagination" },
+    summary: {
+      es: "Biblioteca de paginación de datos. Usa TypeScript y Zod para validar y analizar los parámetros de paginación con seguridad de tipos.",
+      en: "Data pagination library. Uses TypeScript and Zod to validate and parse pagination parameters with type safety.",
+    },
+    technologies: ["TypeScript", "Zod"],
+    links: [
+      { label: GITHUB, url: "https://github.com/Smejia11/paginate-custom" },
+    ],
+  },
+  {
+    id: "spring-boot-jwt-auth-example",
+    title: "spring-boot-jwt-auth-example",
+    kicker: { es: "Ejemplo · Autenticación", en: "Example · Authentication" },
+    summary: {
+      es: "Ejemplo de autenticación y autorización en una aplicación Spring Boot con JWT (JSON Web Tokens).",
+      en: "Authentication and authorization example in a Spring Boot application using JWT (JSON Web Tokens).",
+    },
+    technologies: ["Spring Boot", "Java", "JWT", "MySQL"],
+    links: [
+      {
+        label: GITHUB,
+        url: "https://github.com/Smejia11/spring-boot-jwt-auth-example",
+      },
+    ],
+  },
+];
+
+const PRODUCT_SITE = { es: "Sitio del producto", en: "Product site" };
+
+export const privateProjects: Project[] = [
+  {
+    id: "noacloud",
+    title: "Noacloud",
+    isPrivate: true,
+    kicker: {
+      es: "Plataforma web · Noatec S.A.S.",
+      en: "Web platform · Noatec S.A.S.",
+    },
+    summary: {
+      es: "Plataforma de almacenamiento y gestión de información en la nube que permite a los usuarios mantenerse conectados con su negocio en todo momento y lugar. Facilita el monitoreo de información veraz, precisa y en tiempo real, con un enfoque transversal que aporta valor a distintas unidades de negocio.",
+      en: "Cloud platform for storing and managing information that keeps users connected to their business anytime, anywhere. It enables monitoring of accurate, real-time information, with a cross-cutting approach that adds value to different business units.",
+    },
+    technologies: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "MySQL",
+      "AWS",
+      "Spring Boot",
+      "Serverless",
+    ],
+    links: [
+      {
+        label: PRODUCT_SITE,
+        url: "https://noatec.co/unidades-de-negocio/noacloud/",
+      },
+    ],
+  },
+  {
+    id: "iconnectance",
+    title: "iConnectance",
+    isPrivate: true,
+    kicker: {
+      es: "Plataforma web · Sistran Andina Colombia",
+      en: "Web platform · Sistran Andina Colombia",
+    },
+    summary: {
+      es: "Plataforma omnicanal y configurable de portales de autogestión. Acelera y potencia las transacciones entre compañías de seguros, productores, asegurados y otras entidades del sector asegurador.",
+      en: "Omnichannel, configurable self-service portal platform. It speeds up and strengthens transactions between insurance companies, brokers, policyholders and other entities in the insurance sector.",
+    },
+    technologies: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "Redis",
+      "MongoDB",
+      "Microservices",
+    ],
+    links: [
+      {
+        label: PRODUCT_SITE,
+        url: "https://www.sistran.com/latam/es/iconnectance/",
       },
     ],
   },

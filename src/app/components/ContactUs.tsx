@@ -6,23 +6,31 @@ import {
   InboxArrowDownIcon,
 } from "@heroicons/react/24/outline";
 import { infoData } from "../data/info";
+import { useLang } from "../context/langContext";
+import { ui } from "../i18n/ui";
+import { LangToggle } from "./LangToggle";
 
 export function SimpleForm() {
   const { handleSubmit, isLoading } = useSimpleForm();
+  const { lang } = useLang();
+  const t = ui.contact;
   return (
     <Card
       color="transparent"
       shadow={false}
       className="w-full max-w-lg mx-auto p-6 bg-white rounded-xl shadow-lg space-y-4"
     >
-      <Typography
-        variant="h4"
-        color="blue-gray"
-        className="flex items-center gap-2 leading-none"
-      >
-        <InboxArrowDownIcon className="h-8 w-8 shrink-0" />
-        Contacto
-      </Typography>
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <Typography
+          variant="h4"
+          color="blue-gray"
+          className="flex items-center gap-2 leading-none"
+        >
+          <InboxArrowDownIcon className="h-8 w-8 shrink-0" />
+          {t.title[lang]}
+        </Typography>
+        <LangToggle />
+      </div>
       <div className="flex flex-wrap items-center gap-2 text-blue-gray-500">
         <EnvelopeIcon className="h-5 w-5 shrink-0" />
         <Typography className="font-medium break-all">
@@ -38,31 +46,31 @@ export function SimpleForm() {
       <form className="" onSubmit={handleSubmit}>
         <div className="mb-1 flex flex-col gap-6">
           <Typography variant="h6" color="blue-gray">
-            Tu nombre
+            {t.name[lang]}
           </Typography>
           <input
             className="shadow appearance-none border rounded w-full py-2 px-3 leading-tight 
             focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
             name="name"
             type="text"
-            placeholder="Nombre"
+            placeholder={t.namePlaceholder[lang]}
           />
           <Typography variant="h6" color="blue-gray">
-            Email
+            {t.email[lang]}
           </Typography>
           <input
             className="shadow appearance-none border rounded w-full py-2 px-3 leading-tight 
             focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
             name="email"
             type="email"
-            placeholder="email"
+            placeholder={t.emailPlaceholder[lang]}
           />
           <Typography variant="h6" color="blue-gray">
-            Motivo del contacto
+            {t.reason[lang]}
           </Typography>
           <textarea
             name="description"
-            placeholder="Motivo del contacto"
+            placeholder={t.reason[lang]}
             className="w-full h-32 max-h-60 resize-y rounded-md p-2 border focus:outline-none focus:ring-2 focus:ring-blue-500"
           />
         </div>
@@ -73,7 +81,7 @@ export function SimpleForm() {
           </div>
         ) : (
           <Button type="submit" className="mt-6" fullWidth>
-            Enviar
+            {t.send[lang]}
           </Button>
         )}
       </form>

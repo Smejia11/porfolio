@@ -1,17 +1,17 @@
-import { useAchievementsLang } from "@/app/context/achievementsLangContext";
-import { achievementsCopy, type Lang } from "@/app/data/achievements";
+import { useLang } from "@/app/context/langContext";
+import { LANGS } from "@/app/i18n/types";
+import { ui } from "@/app/i18n/ui";
 
-const options: Lang[] = ["es", "en"];
-
+// Selector ES/EN. Todas las instancias comparten el mismo estado global.
 export function LangToggle() {
-  const { lang, setLang } = useAchievementsLang();
+  const { lang, setLang } = useLang();
   return (
     <div
       role="group"
-      aria-label={achievementsCopy.langLabel[lang]}
+      aria-label={ui.langLabel[lang]}
       className="inline-flex rounded-full border border-blue-gray-100 bg-white p-1 shadow-sm"
     >
-      {options.map((option) => (
+      {LANGS.map((option) => (
         <button
           key={option}
           type="button"

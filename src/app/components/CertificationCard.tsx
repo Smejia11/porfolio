@@ -1,7 +1,9 @@
 import { ShieldCheckIcon } from "@heroicons/react/24/outline";
 import { Card, CardBody, Chip, Typography } from "@material-tailwind/react";
 import { memo } from "react";
-import { achievementsCopy, type Certification, type Lang } from "@/app/data/achievements";
+import type { Certification } from "@/app/data/certifications";
+import type { Lang } from "@/app/i18n/types";
+import { ui } from "@/app/i18n/ui";
 import { ExternalLink } from "./ExternalLink";
 import { VerifyMark } from "./VerifyMark";
 
@@ -25,12 +27,12 @@ function CertificationCard({
           {title}
         </Typography>
         <Typography variant="small" className="font-normal text-gray-700">
-          {achievementsCopy.issuedBy[lang]} <strong>{issuer}</strong>
+          {ui.certifications.issuedBy[lang]} <strong>{issuer}</strong>
           {date ? ` · ${date[lang]}` : null}
         </Typography>
         {appliedIn ? (
           <Typography variant="small" className="mt-2 font-normal text-gray-600">
-            {achievementsCopy.appliedIn[lang]}:{" "}
+            {ui.certifications.appliedIn[lang]}:{" "}
             <a
               href={appliedIn.url}
               target="_blank"
@@ -43,7 +45,7 @@ function CertificationCard({
         ) : null}
         <div className="mt-auto pt-6">
           <ExternalLink href={verifyUrl}>
-            {achievementsCopy.verify[lang]} {platform}
+            {ui.certifications.verify[lang]} {platform}
           </ExternalLink>
         </div>
         <VerifyMark notes={toVerify} />

@@ -8,7 +8,7 @@ const useScroll = () => {
     contactUsRef,
     experianRef,
     projectsRef,
-    openSourceRef,
+    certificationsRef,
   } = useSectionContext();
   const scrollToSection = useCallback(
     (elementRef: { current: { offsetTop: any } }) => {
@@ -31,7 +31,7 @@ const useScroll = () => {
         .with("contactUs", () => scrollToSection(contactUsRef))
         .with("experian", () => scrollToSection(experianRef))
         .with("projects", () => scrollToSection(projectsRef))
-        .with("openSource", () => scrollToSection(openSourceRef))
+        .with("certifications", () => scrollToSection(certificationsRef))
         .otherwise(() => scrollToSection(homeRef)),
 
     [
@@ -40,7 +40,7 @@ const useScroll = () => {
       scrollToSection,
       experianRef,
       projectsRef,
-      openSourceRef,
+      certificationsRef,
     ]
   );
   const redirectionHome = useCallback(
