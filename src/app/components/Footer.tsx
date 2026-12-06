@@ -10,7 +10,7 @@ export function FooterWithLogo() {
   return (
     <footer className="w-full bg-white p-9">
       <div className="flex flex-row flex-wrap items-center justify-center gap-y-6 gap-x-12 bg-white text-center md:justify-between">
-        <img src="/sm.svg" alt="logo-ct" className="w-12" />
+        <img src="/sm.svg" alt="Santiago Mejia" className="w-12" />
         <ul className="flex flex-wrap items-center gap-y-2 gap-x-8">
           <li>
             <Typography
