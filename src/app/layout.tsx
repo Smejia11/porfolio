@@ -1,13 +1,15 @@
-import { aboundMe } from "./data/info";
 import "./globals.css";
 import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Portafolio",
   description: "Portafolio personal de Santiago Abound",
+  // Logo SM: SVG para navegadores modernos, PNG como respaldo y para iOS.
   icons: {
-    icon: aboundMe.srcImage, // favicon principal
-    shortcut: aboundMe.srcImage,
-    apple: aboundMe.srcImage,
+    icon: [
+      { url: "/sm.svg", type: "image/svg+xml" },
+      { url: "/icon-32.png", type: "image/png", sizes: "32x32" },
+    ],
+    apple: { url: "/apple-touch-icon.png", sizes: "180x180" },
   },
 };
 const themeScript = `(function(){try{var t=localStorage.getItem("portfolio-theme");var d=t?t==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;if(d)document.documentElement.classList.add("dark")}catch(e){}})();`;
