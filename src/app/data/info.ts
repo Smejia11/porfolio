@@ -7,11 +7,11 @@ export const aboundMe: {
   srcImage: string;
 } = {
   description: {
-    es: `Ingeniero Full Stack con más de 4 años de experiencia participando activamente en equipos de desarrollo
+    es: `Ingeniero Full Stack con más de 5 años de experiencia participando activamente en equipos de desarrollo
 e investigación en empresas como Noatec S.A.S. y Sistran Andina. A lo largo de este tiempo, he asumido
 distintos roles en el ciclo de vida de los proyectos, aportando en el diseño, desarrollo e implementación
 de soluciones tanto en el frontend como en el backend.`,
-    en: `Full Stack Engineer with more than 4 years of experience actively participating in development
+    en: `Full Stack Engineer with more than 5 years of experience actively participating in development
 and research teams at companies such as Noatec S.A.S. and Sistran Andina. Over this time, I have taken on
 different roles across the project lifecycle, contributing to the design, development and implementation
 of solutions on both the frontend and the backend.`,
