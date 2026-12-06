@@ -79,9 +79,7 @@ export const certifications: Certification[] = [
       label: "express-validator-regex-timeout-sm",
       url: `${LIBRARY_REPO}#security-practices-of-this-project`,
     },
-    toVerify: [
-      "Añadir la fecha de emisión que muestra Credly.",
-    ],
+    date: { es: "Dic. 2026", en: "Dec 2026" },
   },
   {
     id: "skf100",
@@ -92,21 +90,16 @@ export const certifications: Certification[] = [
     platform: "Credly",
     verifyUrl:
       "https://www.credly.com/badges/c30b0619-1505-4058-855f-9bcacf6e04e6/public_url",
-    toVerify: [
-      "Añadir la fecha de emisión que muestra Credly.",
-    ],
+    date: { es: "Nov. 2026", en: "Nov 2026" },
   },
   {
     id: "ai-fluency",
-    title: "AI Fluency",
+    title: "AI Fluency: Framework and foundations",
     issuer: "Anthropic",
-    platform: "Anthropic Academy",
+    platform: "Claude Academy",
     verifyUrl:
       "https://academy.claude.com/verify/31beda3a9e91e370228f774cced4849d",
     date: { es: "Dic. 2026", en: "Dec 2026" },
-    toVerify: [
-      "Confirmar el nombre exacto del certificado y la fecha en la página de verificación (no se pudo abrir academy.claude.com desde el entorno de revisión).",
-    ],
   },
 ];
 
