@@ -92,7 +92,7 @@ export const experience: Experience[] = [
       },
     ],
     // Tecnologías nombradas en los logros.
-    technologies: ["Node.js", "Microservices", "API Gateway", "Redis", "React"],
+    technologies: ["Node.js", "NestJS", "Microservices", "API Gateway", "Redis", "React"],
     links: [
       {
         label: "iConnectance",

@@ -256,6 +256,7 @@ export const privateProjects: Project[] = [
       "React",
       "TypeScript",
       "Node.js",
+      "NestJS",
       "Express",
       "Azure",
       "Docker",
