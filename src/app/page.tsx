@@ -10,6 +10,9 @@ import { useEffect } from "react";
 import SectionExperian from "./Section/SectionExperian";
 import SectionProjects from "./Section/SectionProjects";
 import { FooterWithLogo } from "./components/Footer";
+import SectionOpenSource from "./Section/SectionOpenSource";
+import SectionCertifications from "./Section/SectionCertifications";
+import { AchievementsLangProvider } from "./context/achievementsLangContext";
 
 export default function Home() {
   useEffect(() => {
@@ -21,6 +24,10 @@ export default function Home() {
       <SectionHome />
       <SectionExperian />
       <SectionProjects />
+      <AchievementsLangProvider>
+        <SectionOpenSource />
+        <SectionCertifications />
+      </AchievementsLangProvider>
       <SectionContactUs />
       <FooterWithLogo />
       <FabButton />

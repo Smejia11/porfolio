@@ -21,6 +21,7 @@ export const useNavbar = () => {
     { ref: "home", value: "Sobre mi" },
     { ref: "experian", value: "Experiencia Laboral" },
     { ref: "projects", value: "Proyectos" },
+    { ref: "openSource", value: "Logros" },
     { ref: "contactUs", value: "Contacto" },
   ];
 
