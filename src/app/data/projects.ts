@@ -100,8 +100,8 @@ export const openSourceProjects: Project[] = [
         en: "Helmet with CSP, rate limiting with @nestjs/throttler, logging with pino and OpenAPI docs with Swagger.",
       },
       {
-        es: "Pruebas unitarias con Jest.",
-        en: "Unit tests with Jest.",
+        es: "Horas hábiles calculadas al minuto (salta almuerzo, noches y festivos), con 24 pruebas unitarias en Jest y pruebas e2e del endpoint con Supertest.",
+        en: "Business hours computed to the minute (skipping lunch, nights and holidays), with 24 Jest unit tests and e2e tests of the endpoint with Supertest.",
       },
     ],
     technologies: [
