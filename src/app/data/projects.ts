@@ -137,15 +137,19 @@ export const openSourceProjects: Project[] = [
         en: "Atomic updates on nested MongoDB documents with MongoTemplate and arrayFilters (branch → product).",
       },
       {
-        es: "Errores 404 uniformes con @RestControllerAdvice.",
-        en: "Uniform 404 errors with @RestControllerAdvice.",
+        es: "Nombres únicos por nivel (409), Bean Validation (400) y 404 que indican qué falta, con un formato de error uniforme.",
+        en: "Unique names per level (409), Bean Validation (400) and 404s that say what is missing, with a uniform error format.",
       },
       {
-        es: "Imagen Docker multi-stage y Docker Compose con MongoDB.",
-        en: "Multi-stage Docker image and Docker Compose with MongoDB.",
+        es: "Pruebas de integración contra MongoDB real con Testcontainers y pruebas del controlador con @WebMvcTest, en GitHub Actions.",
+        en: "Integration tests against a real MongoDB with Testcontainers and controller tests with @WebMvcTest, on GitHub Actions.",
+      },
+      {
+        es: "Docker Compose levanta la API y MongoDB sin configuración adicional.",
+        en: "Docker Compose starts the API and MongoDB with no extra configuration.",
       },
     ],
-    technologies: ["Java 21", "Spring Boot 4", "MongoDB", "Docker"],
+    technologies: ["Java 21", "Spring Boot 4", "MongoDB", "Docker", "Testcontainers"],
     links: [
       {
         label: GITHUB,
