@@ -90,6 +90,10 @@ export const experience: Experience[] = [
         es: "Desarrollé microservicios escalables con Node.js e integré un API Gateway para la gestión centralizada, segura y eficiente de los endpoints. Además, construí interfaces de usuario dinámicas y reutilizables con React.js.",
         en: "Developed scalable microservices with Node.js and integrated an API Gateway for centralized, secure and efficient endpoint management. I also built dynamic, reusable user interfaces with React.js.",
       },
+      {
+        es: "Migré servicios de Express a NestJS, llevándolos a su arquitectura modular con inyección de dependencias.",
+        en: "Migrated services from Express to NestJS, moving them to its modular architecture with dependency injection.",
+      },
     ],
     // Tecnologías nombradas en los logros.
     technologies: ["Node.js", "NestJS", "Microservices", "API Gateway", "Redis", "React"],
