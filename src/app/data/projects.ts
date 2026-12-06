@@ -200,8 +200,12 @@ export const openSourceProjects: Project[] = [
         en: "Only accepts queues with a registered worker; the client's token is never stored in Redis; graceful shutdown waits for running jobs.",
       },
       {
-        es: "26 pruebas contra Redis real con workers reales; CI con contenedor de Redis y construcción de la imagen Docker.",
-        en: "26 tests against a real Redis with real workers; CI with a Redis container and a Docker image build.",
+        es: "Dashboard de operación (bull-board) y endpoint de estado de workers que responde 503 si una cola queda sin consumidores; protegido con credenciales propias, bloqueo tras intentos fallidos y solo lectura por defecto.",
+        en: "Operations dashboard (bull-board) and a worker-status endpoint that answers 503 when a queue has no consumers; protected by its own credentials, lockout after failed attempts and read-only by default.",
+      },
+      {
+        es: "37 pruebas contra Redis real con workers reales; CI con contenedor de Redis y construcción de la imagen Docker.",
+        en: "37 tests against a real Redis with real workers; CI with a Redis container and a Docker image build.",
       },
     ],
     technologies: ["Node.js", "TypeScript", "Express", "BullMQ", "Redis", "Docker"],
