@@ -84,15 +84,15 @@ export const certifications: Certification[] = [
     ],
   },
   {
-    id: "lfd122",
-    title: "Understanding the OWASP Top 10 Security Threats",
-    code: "LFD122",
+    id: "skf100",
+    title: "Understanding the OWASP® Top 10 Security Threats",
+    // Código según Credly. El banner muestra "LFD122".
+    code: "SKF100",
     issuer: "The Linux Foundation",
     platform: "Credly",
     verifyUrl:
       "https://www.credly.com/badges/c30b0619-1505-4058-855f-9bcacf6e04e6/public_url",
     toVerify: [
-      "Confirmar que este enlace de Credly corresponde a LFD122 (asignado por descarte: el otro enlace es LFD121).",
       "Añadir la fecha de emisión que muestra Credly.",
     ],
   },
