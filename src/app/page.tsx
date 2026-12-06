@@ -6,6 +6,7 @@ import SectionContactUs from "@/app/Section/SectionContactUs";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import FabButton from "./components/FabButton";
+import ThemeToggle from "./components/ThemeToggle";
 import { useEffect } from "react";
 import SectionExperian from "./Section/SectionExperian";
 import SectionProjects from "./Section/SectionProjects";
@@ -27,6 +28,7 @@ export default function Home() {
         <SectionCertifications />
         <SectionContactUs />
         <FooterWithLogo />
+        <ThemeToggle />
         <FabButton />
       </SectionProvider>
     </LangProvider>

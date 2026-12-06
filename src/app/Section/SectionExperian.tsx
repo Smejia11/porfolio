@@ -36,7 +36,7 @@ function SectionExperian() {
             />
             <span
               aria-hidden
-              className="absolute left-[7px] top-8 hidden h-3.5 w-3.5 rounded-full border-2 border-white bg-blue-gray-900 shadow md:block"
+              className="absolute left-[7px] top-8 hidden h-3.5 w-3.5 rounded-full border-2 border-white bg-blue-gray-900 shadow md:block dark:border-[#0a0d14] dark:bg-cyan-400"
             />
             <ExperienceCard item={exp} lang={lang} />
           </li>

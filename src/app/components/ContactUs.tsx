@@ -80,7 +80,11 @@ export function SimpleForm() {
             <Spinner color="blue-gray" className="h-8 w-8" />
           </div>
         ) : (
-          <Button type="submit" className="mt-6" fullWidth>
+          <Button
+            type="submit"
+            className="mt-6 dark:bg-cyan-400 dark:text-[#0a0d14] dark:shadow-none"
+            fullWidth
+          >
             {t.send[lang]}
           </Button>
         )}

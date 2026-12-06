@@ -4,6 +4,10 @@ import type { Localized } from "./types";
 // certificaciones) vive en data/.
 export const ui = {
   langLabel: { es: "Idioma", en: "Language" },
+  theme: {
+    toDark: { es: "Activar modo oscuro", en: "Switch to dark mode" },
+    toLight: { es: "Activar modo claro", en: "Switch to light mode" },
+  },
   nav: {
     home: { es: "Sobre mí", en: "About" },
     experian: { es: "Experiencia", en: "Experience" },

@@ -6,3 +6,71 @@ body {
   color: #f5f5f5;
   background: #fafafa
 }
+
+/*
+ * Modo oscuro. Material Tailwind no trae variantes dark, así que aquí se
+ * reasignan los colores que usan sus componentes y las secciones. Los casos
+ * que necesitan invertirse (selector de idioma, botones, FAB) usan clases
+ * dark: en el propio componente.
+ */
+html.dark {
+  color-scheme: dark;
+  --dark-bg: #0a0d14;
+  --dark-surface: #121722;
+  --dark-surface-2: #1a2030;
+  --dark-border: #273044;
+  --dark-text: #e6e9ef;
+  --dark-text-2: #c8cfdb;
+  --dark-muted: #9aa4b6;
+}
+
+html.dark body {
+  background: var(--dark-bg);
+  color: var(--dark-text);
+}
+
+html.dark .bg-white {
+  background-color: var(--dark-surface);
+}
+html.dark .bg-blue-gray-100 {
+  background-color: var(--dark-border);
+}
+
+html.dark .text-blue-gray-900,
+html.dark .text-blue-gray-800,
+html.dark .text-gray-900,
+html.dark .text-gray-800 {
+  color: var(--dark-text);
+}
+html.dark .text-blue-gray-700,
+html.dark .text-gray-700 {
+  color: var(--dark-text-2);
+}
+html.dark .text-blue-gray-600,
+html.dark .text-blue-gray-500,
+html.dark .text-gray-600,
+html.dark .text-gray-500 {
+  color: var(--dark-muted);
+}
+
+html.dark .border-blue-gray-50,
+html.dark .border-blue-gray-100,
+html.dark .border-white\/80,
+html.dark .lg\:border-blue-gray-50 {
+  border-color: var(--dark-border);
+}
+html.dark .border-gray-900 {
+  border-color: var(--dark-muted);
+  color: var(--dark-text-2);
+}
+
+html.dark input,
+html.dark textarea {
+  background-color: var(--dark-surface-2);
+  border-color: var(--dark-border);
+  color: var(--dark-text);
+}
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: var(--dark-muted);
+}
