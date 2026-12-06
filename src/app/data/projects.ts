@@ -226,8 +226,8 @@ export const privateProjects: Project[] = [
     },
     highlights: [
       {
-        es: "Construí la sincronización de imágenes con Amazon S3: una tarea periódica en cada máquina de vending sube las fotos del usuario que dispensa y del producto dispensado a una API en Spring Boot, que las sincroniza con S3.",
-        en: "Built the image sync to Amazon S3: a periodic task on each vending machine uploads photos of the dispensing user and the dispensed product to a Spring Boot API, which syncs them to S3.",
+        es: "Construí la sincronización de imágenes con Amazon S3: una tarea periódica en cada máquina de vending sube las fotos del usuario que dispensa y del producto dispensado a una API en Spring Boot, que las sincroniza con S3, con reintentos con backoff exponencial ante fallos.",
+        en: "Built the image sync to Amazon S3: a periodic task on each vending machine uploads photos of the dispensing user and the dispensed product to a Spring Boot API, which syncs them to S3, retrying with exponential backoff on failure.",
       },
       {
         es: "Construí una API que reprocesa la tabla de ventas de MySQL a MongoDB: lee en bloques, a un ritmo controlado, e inserta cada bloque en MongoDB.",
@@ -274,8 +274,8 @@ export const privateProjects: Project[] = [
         en: "Developed APIs and their optimized Docker images in a 14-microservice platform deployed on Azure Kubernetes Service (AKS).",
       },
       {
-        es: "Construí la API integradora que sincroniza con el core asegurador SISE las cotizaciones, emisiones y pólizas guardadas en MongoDB.",
-        en: "Built the integration API that syncs the quotes, policy issuances and policies stored in MongoDB with the SISE insurance core.",
+        es: "Construí la API integradora que sincroniza con el core asegurador SISE las cotizaciones, emisiones y pólizas guardadas en MongoDB, con manejo de errores y reintentos con backoff exponencial.",
+        en: "Built the integration API that syncs the quotes, policy issuances and policies stored in MongoDB with the SISE insurance core, with error handling and retries with exponential backoff.",
       },
       {
         es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación (JWT con Passport y guards).",
