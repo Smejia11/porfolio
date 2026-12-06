@@ -274,8 +274,8 @@ export const privateProjects: Project[] = [
         en: "Developed APIs and their optimized Docker images in a 14-microservice platform deployed on Azure Kubernetes Service (AKS).",
       },
       {
-        es: "Las cotizaciones, emisiones y pólizas se guardan en MongoDB, y una API integradora las sincroniza con el core asegurador SISE.",
-        en: "Quotes, policy issuances and policies are stored in MongoDB, and an integration API syncs them with the SISE insurance core.",
+        es: "Construí la API integradora que sincroniza con el core asegurador SISE las cotizaciones, emisiones y pólizas guardadas en MongoDB.",
+        en: "Built the integration API that syncs the quotes, policy issuances and policies stored in MongoDB with the SISE insurance core.",
       },
       {
         es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación (JWT con Passport y guards).",

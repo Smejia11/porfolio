@@ -94,6 +94,10 @@ export const experience: Experience[] = [
         es: "Migré de Express a NestJS los servicios de logs, eventos y autenticación; este último con JWT mediante Passport y rutas protegidas con guards de NestJS.",
         en: "Migrated the logging, events and authentication services from Express to NestJS; the latter uses JWT via Passport, with routes protected by NestJS guards.",
       },
+      {
+        es: "Construí la API integradora que sincroniza con el core asegurador SISE las cotizaciones, emisiones y pólizas guardadas en MongoDB.",
+        en: "Built the integration API that syncs the quotes, policy issuances and policies stored in MongoDB with the SISE insurance core.",
+      },
     ],
     // Tecnologías nombradas en los logros.
     technologies: [
