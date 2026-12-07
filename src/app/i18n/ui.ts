@@ -58,8 +58,8 @@ export const ui = {
     verify: { es: "Verificar en", en: "Verify on" },
     appliedIn: { es: "Aplicado en", en: "Applied in" },
     bannerAlt: {
-      es: "Banner de Santiago Mejía, Software Engineer y Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), con los certificados de The Linux Foundation LFD121 Developing Secure Software y LFD122 Understanding the OWASP Top 10 Security Threats.",
-      en: "Banner of Santiago Mejía, Software Engineer and Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), showing The Linux Foundation certificates LFD121 Developing Secure Software and LFD122 Understanding the OWASP Top 10 Security Threats.",
+      es: "Banner de Santiago Mejía, Software Engineer y Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), con los certificados de The Linux Foundation LFD121 Developing Secure Software y SKF100 Understanding the OWASP Top 10 Security Threats.",
+      en: "Banner of Santiago Mejía, Software Engineer and Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), showing The Linux Foundation certificates LFD121 Developing Secure Software and SKF100 Understanding the OWASP Top 10 Security Threats.",
     },
   },
   contact: {

@@ -33,7 +33,8 @@ export const certifications: Certification[] = [
   {
     id: "skf100",
     title: "Understanding the OWASP® Top 10 Security Threats",
-    // Código según Credly. El banner muestra "LFD122".
+    // Código según Credly, que es lo que verifica un reclutador. La imagen del banner
+    // del curso muestra "LFD122"; en textos del sitio y en el CV se usa SKF100.
     code: "SKF100",
     issuer: "The Linux Foundation",
     platform: "Credly",
