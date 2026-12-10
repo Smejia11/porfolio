@@ -8,6 +8,13 @@ export interface ProjectLink {
   url: string;
 }
 
+// Insignia externa verificable (p. ej. OpenSSF Best Practices).
+export interface ProjectBadge {
+  src: string;
+  href: string;
+  alt: string;
+}
+
 export interface Project {
   id: string;
   title: string;
@@ -18,6 +25,7 @@ export interface Project {
   meta?: string[];
   technologies: string[];
   links: ProjectLink[];
+  badges?: ProjectBadge[];
   featured?: boolean;
   isPrivate?: boolean;
   toVerify?: string[];
@@ -48,8 +56,12 @@ export const openSourceProjects: Project[] = [
         en: "Defense in depth: strings only, length limit before evaluation, full match by default and a timeout.",
       },
       {
-        es: "Prácticas OpenSSF en el repositorio: CodeQL, OpenSSF Scorecard, Dependabot y GitHub Actions fijadas por SHA.",
-        en: "OpenSSF practices in the repository: CodeQL, OpenSSF Scorecard, Dependabot and GitHub Actions pinned by SHA.",
+        es: "Insignia OpenSSF Best Practices (nivel passing, 100 % de criterios) y prácticas OpenSSF en el repositorio: CodeQL, OpenSSF Scorecard, Dependabot y GitHub Actions fijadas por SHA.",
+        en: "OpenSSF Best Practices badge (passing level, 100% of criteria) and OpenSSF practices in the repository: CodeQL, OpenSSF Scorecard, Dependabot and GitHub Actions pinned by SHA.",
+      },
+      {
+        es: "Modelo de amenazas documentado, fuzzing en CI y política de divulgación coordinada (SECURITY.md) que exige entrada reproducible y revisión humana de reportes hechos con IA, como enseña LFD126.",
+        en: "Documented threat model, fuzzing in CI and a coordinated disclosure policy (SECURITY.md) that requires a reproducible input and human review of AI-assisted reports, as taught in LFD126.",
       },
       {
         es: "Cero dependencias en runtime · CommonJS y ESM · tipos de TypeScript · Node.js ≥ 20.",
@@ -57,6 +69,13 @@ export const openSourceProjects: Project[] = [
       },
     ],
     install: "npm i express-validator-regex-timeout-sm",
+    badges: [
+      {
+        src: "https://www.bestpractices.dev/projects/17459/badge",
+        href: "https://www.bestpractices.dev/projects/17459",
+        alt: "OpenSSF Best Practices",
+      },
+    ],
     meta: ["v1.0.0", "MIT"],
     technologies: [
       "Node.js",
