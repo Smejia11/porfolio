@@ -8,7 +8,8 @@ export interface ProjectLink {
   url: string;
 }
 
-// Insignia externa verificable (p. ej. OpenSSF Best Practices).
+// Insignia verificable (p. ej. OpenSSF Best Practices). `src` es una imagen local;
+// `href` lleva a la verificación pública.
 export interface ProjectBadge {
   src: string;
   href: string;
@@ -71,7 +72,8 @@ export const openSourceProjects: Project[] = [
     install: "npm i express-validator-regex-timeout-sm",
     badges: [
       {
-        src: "https://www.bestpractices.dev/projects/17459/badge",
+        // Copia local: no se carga nada de terceros hasta que el visitante hace clic.
+        src: "/badges/openssf-best-practices-passing.svg",
         href: "https://www.bestpractices.dev/projects/17459",
         alt: "OpenSSF Best Practices",
       },

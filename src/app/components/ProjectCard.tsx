@@ -62,7 +62,7 @@ function ProjectCard({
         <div className="mb-4 flex flex-wrap gap-2">
           {badges.map(({ src, href, alt }) => (
             <a key={href} href={href} target="_blank" rel="noreferrer">
-              {/* eslint-disable-next-line @next/next/no-img-element -- insignia SVG externa que se actualiza sola */}
+              {/* eslint-disable-next-line @next/next/no-img-element -- SVG estático local de 20 px */}
               <img src={src} alt={alt} height={20} className="h-5 w-auto" loading="lazy" />
             </a>
           ))}
