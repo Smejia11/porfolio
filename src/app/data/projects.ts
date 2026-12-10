@@ -52,6 +52,10 @@ export const openSourceProjects: Project[] = [
         en: "OpenSSF practices in the repository: CodeQL, OpenSSF Scorecard, Dependabot and GitHub Actions pinned by SHA.",
       },
       {
+        es: "Modelo de amenazas documentado, fuzzing en CI y política de divulgación coordinada (SECURITY.md) que exige entrada reproducible y revisión humana de reportes hechos con IA, como enseña LFD126.",
+        en: "Documented threat model, fuzzing in CI and a coordinated disclosure policy (SECURITY.md) that requires a reproducible input and human review of AI-assisted reports, as taught in LFD126.",
+      },
+      {
         es: "Cero dependencias en runtime · CommonJS y ESM · tipos de TypeScript · Node.js ≥ 20.",
         en: "Zero runtime dependencies · CommonJS and ESM · TypeScript types · Node.js ≥ 20.",
       },

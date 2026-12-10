@@ -51,12 +51,14 @@ export const ui = {
   certifications: {
     title: { es: "Certificaciones", en: "Certifications" },
     intro: {
-      es: "Credenciales con enlace de verificación pública.",
-      en: "Credentials with a public verification link.",
+      es: "Credenciales con enlace de verificación pública o ID de credencial.",
+      en: "Credentials with a public verification link or credential ID.",
     },
     issuedBy: { es: "Emitido por", en: "Issued by" },
     verify: { es: "Verificar en", en: "Verify on" },
     appliedIn: { es: "Aplicado en", en: "Applied in" },
+    credentialId: { es: "ID de credencial", en: "Credential ID" },
+    notes: { es: "Apuntes de estudio", en: "Study notes" },
     bannerAlt: {
       es: "Banner de Santiago Mejía, Software Engineer y Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), con los certificados de The Linux Foundation LFD121 Developing Secure Software y SKF100 Understanding the OWASP Top 10 Security Threats.",
       en: "Banner of Santiago Mejía, Software Engineer and Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), showing The Linux Foundation certificates LFD121 Developing Secure Software and SKF100 Understanding the OWASP Top 10 Security Threats.",

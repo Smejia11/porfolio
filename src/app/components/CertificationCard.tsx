@@ -14,8 +14,18 @@ function CertificationCard({
   certification: Certification;
   lang: Lang;
 }) {
-  const { title, code, issuer, platform, verifyUrl, date, appliedIn, toVerify } =
-    certification;
+  const {
+    title,
+    code,
+    issuer,
+    platform,
+    verifyUrl,
+    credentialId,
+    date,
+    appliedIn,
+    notesUrl,
+    toVerify,
+  } = certification;
   return (
     <Card className="w-full shadow-lg">
       <CardBody className="flex h-full flex-col p-6">
@@ -43,10 +53,21 @@ function CertificationCard({
             </a>
           </Typography>
         ) : null}
-        <div className="mt-auto pt-6">
-          <ExternalLink href={verifyUrl}>
-            {ui.certifications.verify[lang]} {platform}
-          </ExternalLink>
+        {credentialId ? (
+          <Typography variant="small" className="mt-2 font-normal text-gray-600">
+            {ui.certifications.credentialId[lang]}:{" "}
+            <span className="font-mono text-xs text-blue-gray-800">{credentialId}</span>
+          </Typography>
+        ) : null}
+        <div className="mt-auto flex flex-wrap gap-2 pt-6">
+          {verifyUrl ? (
+            <ExternalLink href={verifyUrl}>
+              {ui.certifications.verify[lang]} {platform}
+            </ExternalLink>
+          ) : null}
+          {notesUrl ? (
+            <ExternalLink href={notesUrl}>{ui.certifications.notes[lang]}</ExternalLink>
+          ) : null}
         </div>
         <VerifyMark notes={toVerify} />
       </CardBody>

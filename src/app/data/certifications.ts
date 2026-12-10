@@ -8,13 +8,34 @@ export interface Certification {
   code?: string;
   issuer: string;
   platform: string;
-  verifyUrl: string;
+  // Enlace público de verificación (p. ej. Credly). Si no existe, se muestra `credentialId`.
+  verifyUrl?: string;
+  credentialId?: string;
   date?: Localized;
   appliedIn?: { label: string; url: string };
+  // Repositorio público con los apuntes de estudio del curso.
+  notesUrl?: string;
   toVerify?: string[];
 }
 
 export const certifications: Certification[] = [
+  {
+    id: "lfd126",
+    title: "Finding and Fixing Vulnerabilities Using AI",
+    code: "LFD126",
+    issuer: "The Linux Foundation",
+    platform: "Credly",
+    // Certificado de finalización (examen final 100 %). Sin badge de Credly por ahora:
+    // cuando llegue, agregar aquí su URL pública en `verifyUrl`.
+    credentialId: "LF4zsis38owr",
+    appliedIn: {
+      label: "express-validator-regex-timeout-sm",
+      url: "https://github.com/Smejia11/express-validator-regex-timeout-sm",
+    },
+    notesUrl:
+      "https://github.com/Smejia11/FINDING-AND-FIXING-VULNERABILITIES-USING-AI-LFD126-",
+    date: { es: "Dic. 2026", en: "Dec 2026" },
+  },
   {
     id: "lfd121",
     title: "Developing Secure Software",
@@ -28,6 +49,7 @@ export const certifications: Certification[] = [
       label: "express-validator-regex-timeout-sm",
       url: "https://github.com/Smejia11/express-validator-regex-timeout-sm#security-practices-of-this-project",
     },
+    notesUrl: "https://github.com/Smejia11/desarrollo-de-software-seguro-lfd121",
     date: { es: "Dic. 2026", en: "Dec 2026" },
   },
   {
