@@ -57,8 +57,8 @@ export const openSourceProjects: Project[] = [
         en: "Defense in depth: strings only, length limit before evaluation, full match by default and a timeout.",
       },
       {
-        es: "Insignia OpenSSF Best Practices (nivel passing, 100 % de criterios) y prácticas OpenSSF en el repositorio: CodeQL, OpenSSF Scorecard, Dependabot y GitHub Actions fijadas por SHA.",
-        en: "OpenSSF Best Practices badge (passing level, 100% of criteria) and OpenSSF practices in the repository: CodeQL, OpenSSF Scorecard, Dependabot and GitHub Actions pinned by SHA.",
+        es: "Insignia OpenSSF Best Practices (nivel passing, 100 % de criterios) y OSPS Baseline nivel 2, con prácticas OpenSSF en el repositorio: CodeQL que bloquea alertas graves, OpenSSF Scorecard, Dependabot, GitHub Actions fijadas por SHA, firma DCO obligatoria y SBOM en cada release.",
+        en: "OpenSSF Best Practices badge (passing level, 100% of criteria) and OSPS Baseline level 2, with OpenSSF practices in the repository: CodeQL blocking serious alerts, OpenSSF Scorecard, Dependabot, GitHub Actions pinned by SHA, required DCO sign-off and an SBOM with every release.",
       },
       {
         es: "Modelo de amenazas documentado, fuzzing en CI y política de divulgación coordinada (SECURITY.md) que exige entrada reproducible y revisión humana de reportes hechos con IA, como enseña LFD126.",
@@ -77,8 +77,14 @@ export const openSourceProjects: Project[] = [
         href: "https://www.bestpractices.dev/projects/17459",
         alt: "OpenSSF Best Practices",
       },
+      {
+        // Imagen remota: muestra siempre el nivel actual del OSPS Baseline.
+        src: "https://www.bestpractices.dev/projects/17459/baseline",
+        href: "https://www.bestpractices.dev/projects/17459",
+        alt: "OpenSSF Baseline",
+      },
     ],
-    meta: ["v1.0.0", "MIT"],
+    meta: ["v1.0.12", "MIT"],
     technologies: [
       "Node.js",
       "Express",
