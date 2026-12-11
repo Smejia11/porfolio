@@ -20,6 +20,16 @@ export interface Certification {
 
 export const certifications: Certification[] = [
   {
+    id: "lfd125",
+    title: "Security for Software Development Managers",
+    code: "LFD125",
+    issuer: "The Linux Foundation",
+    platform: "Credly",
+    verifyUrl:
+      "https://www.credly.com/badges/9549bdaa-c692-4bfd-9716-fe992a4323f4/public_url",
+    date: { es: "Dic. 2026", en: "Dec 2026" },
+  },
+  {
     id: "lfd126",
     title: "Finding and Fixing Vulnerabilities Using AI",
     code: "LFD126",

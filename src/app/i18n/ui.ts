@@ -60,8 +60,8 @@ export const ui = {
     credentialId: { es: "ID de credencial", en: "Credential ID" },
     notes: { es: "Apuntes de estudio", en: "Study notes" },
     bannerAlt: {
-      es: "Banner de Santiago Mejía, Software Engineer y Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), con los certificados de The Linux Foundation LFD126 Finding and Fixing Vulnerabilities Using AI, LFD121 Developing Secure Software y SKF100 Understanding the OWASP Top 10 Security Threats.",
-      en: "Banner of Santiago Mejía, Software Engineer and Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), showing The Linux Foundation certificates LFD126 Finding and Fixing Vulnerabilities Using AI, LFD121 Developing Secure Software and SKF100 Understanding the OWASP Top 10 Security Threats.",
+      es: "Banner de Santiago Mejía, Software Engineer y Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), con los certificados de The Linux Foundation LFD125 Security for Software Development Managers, LFD126 Finding and Fixing Vulnerabilities Using AI, LFD121 Developing Secure Software y SKF100 Understanding the OWASP Top 10 Security Threats.",
+      en: "Banner of Santiago Mejía, Software Engineer and Electronic Engineer (Backend, Full Stack, Security, Cloud, DevOps), showing The Linux Foundation certificates LFD125 Security for Software Development Managers, LFD126 Finding and Fixing Vulnerabilities Using AI, LFD121 Developing Secure Software and SKF100 Understanding the OWASP Top 10 Security Threats.",
     },
   },
   contact: {
