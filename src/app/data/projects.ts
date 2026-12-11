@@ -80,7 +80,8 @@ export const openSourceProjects: Project[] = [
       {
         // Imagen remota: muestra siempre el nivel actual del OSPS Baseline.
         src: "https://www.bestpractices.dev/projects/17459/baseline",
-        href: "https://www.bestpractices.dev/projects/17459",
+        // Página del nivel alcanzado; /projects/17459 abre la de Best Practices (passing).
+        href: "https://www.bestpractices.dev/projects/17459/baseline-2",
         alt: "OpenSSF Baseline",
       },
     ],
