@@ -27,6 +27,8 @@ export const certifications: Certification[] = [
     platform: "Credly",
     verifyUrl:
       "https://www.credly.com/badges/b4466096-44a5-4ea3-bf05-1e1b977ec696",
+    // ID del certificado de finalización (11 dic. 2026).
+    credentialId: "LF-llt093l0gv",
     date: { es: "Dic. 2026", en: "Dec 2026" },
   },
   {
