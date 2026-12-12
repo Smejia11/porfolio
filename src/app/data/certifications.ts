@@ -20,6 +20,16 @@ export interface Certification {
 
 export const certifications: Certification[] = [
   {
+    id: "lfs184",
+    title: "Introduction to JavaScript Security",
+    code: "LFS184",
+    issuer: "The Linux Foundation",
+    platform: "Credly",
+    verifyUrl:
+      "https://www.credly.com/badges/b4466096-44a5-4ea3-bf05-1e1b977ec696",
+    date: { es: "Dic. 2026", en: "Dec 2026" },
+  },
+  {
     id: "lfel1004",
     title: "Authentication and Authorization for Web/API",
     code: "LFEL1004",
