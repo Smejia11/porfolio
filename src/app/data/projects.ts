@@ -84,6 +84,13 @@ export const openSourceProjects: Project[] = [
         href: "https://www.bestpractices.dev/projects/17459/baseline-2",
         alt: "OpenSSF Baseline",
       },
+      {
+        // Imagen remota: análisis de cadena de suministro de Socket para la versión publicada.
+        // Actualizar la versión junto con `meta` en cada release.
+        src: "https://badge.socket.dev/npm/package/express-validator-regex-timeout-sm/1.0.12",
+        href: "https://badge.socket.dev/npm/package/express-validator-regex-timeout-sm/1.0.12",
+        alt: "Socket",
+      },
     ],
     meta: ["v1.0.12", "MIT"],
     technologies: [
