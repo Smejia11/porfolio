@@ -114,6 +114,58 @@ export const openSourceProjects: Project[] = [
     ],
   },
   {
+    id: "ai-code-runner-sm",
+    title: "ai-code-runner-sm",
+    kicker: {
+      es: "Librería open source · npm · Sandbox para código de IA",
+      en: "Open-source library · npm · Sandbox for AI code",
+    },
+    summary: {
+      es: "Ejecuta código JavaScript/TypeScript y tests de node:test generados por IA dentro de sandboxes en capas (nono con Landlock, o una microVM con E2B), con límites de tiempo, memoria y salida y un log de ejecuciones a prueba de manipulación.",
+      en: "Runs AI-generated JavaScript/TypeScript code and node:test files inside layered sandboxes (nono with Landlock, or an E2B microVM), with time, memory and output limits and a tamper-evident execution log.",
+    },
+    highlights: [
+      {
+        es: "Problema: el código que escribe una IA no es de confianza; ejecutarlo en el host expone archivos como ~/.ssh o .env, variables de entorno y la red.",
+        en: "Problem: code written by an AI is untrusted; running it on the host exposes files like ~/.ssh or .env, environment variables and the network.",
+      },
+      {
+        es: "Defensa en profundidad: node --permission dentro de nono (Landlock, sin red, /tmp privado, sin heredar el entorno). Un test comprueba que nono bloquea por sí solo con node --permission desactivado.",
+        en: "Defense in depth: node --permission inside nono (Landlock, no network, private /tmp, no inherited environment). A test checks that nono blocks on its own with node --permission disabled.",
+      },
+      {
+        es: "Falla cerrado: un timeout, un límite o un fallo del sandbox nunca se reporta como ok. Log con cadena de hashes y verifyLog() para detectar entradas editadas, borradas o reordenadas.",
+        en: "Fails closed: a timeout, a limit or a sandbox failure is never reported as ok. Hash-chained log with verifyLog() to detect edited, deleted or reordered entries.",
+      },
+      {
+        es: "Cada protección tiene un test de ataque, más fuzzing con fast-check en cada PR y semanal. Aplica el curso LFD126: aislamiento según la capacidad del código y validación empírica.",
+        en: "Every protection has an attack test, plus fast-check fuzzing on every PR and weekly. Applies the LFD126 course: isolation matched to capability and empirical validation.",
+      },
+      {
+        es: "Publicada con trusted publishing y provenance, SBOM CycloneDX en cada release, CodeQL, OpenSSF Scorecard y lista blanca de dependencias. Cero dependencias en runtime · API y CLI (ai-runner) · Node.js ≥ 22.18 · probada en Linux.",
+        en: "Published with trusted publishing and provenance, a CycloneDX SBOM with every release, CodeQL, OpenSSF Scorecard and a dependency allowlist. Zero runtime dependencies · API and CLI (ai-runner) · Node.js ≥ 22.18 · tested on Linux.",
+      },
+    ],
+    install: "npm i ai-code-runner-sm",
+    meta: ["v0.2.0", "MIT"],
+    technologies: [
+      "Node.js 22",
+      "TypeScript",
+      "nono (Landlock)",
+      "node --permission",
+      "E2B",
+      "fast-check",
+      "CodeQL",
+    ],
+    links: [
+      { label: GITHUB, url: "https://github.com/Smejia11/ai-code-runner-sm" },
+      {
+        label: { es: "npm", en: "npm" },
+        url: "https://www.npmjs.com/package/ai-code-runner-sm",
+      },
+    ],
+  },
+  {
     id: "business-date-api",
     title: "business-date-api",
     kicker: { es: "API REST · NestJS", en: "REST API · NestJS" },
