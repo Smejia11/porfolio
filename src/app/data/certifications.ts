@@ -62,7 +62,7 @@ export const certifications: Certification[] = [
     verifyUrl:
       "https://www.credly.com/badges/72387539-ea6d-498e-be93-b2eca3ae5659/public_url",
     // ID del certificado de finalización (examen final 100 %).
-    credentialId: "LF4zsis38owr",
+    credentialId: "LF-4zsis38owr",
     appliedIn: {
       label: "express-validator-regex-timeout-sm",
       url: "https://github.com/Smejia11/express-validator-regex-timeout-sm",
