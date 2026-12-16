@@ -176,5 +176,5 @@ export const infoData = {
   phone: "+57 305 439 6914",
   gitHub: "https://github.com/Smejia11",
   linkedIn: "https://www.linkedin.com/in/santiago-mejia-oquendo-285bba21a/",
-  cv: "https://drive.google.com/file/d/1TsopFdwdGGHU9Pj93x00jeXOYVSX_eNp/view?usp=drive_link",
+  cv: "https://drive.google.com/file/d/1qax-56bogcaWwagNTQVa1R33mZxgpt2A/view?usp=drive_link",
 };
