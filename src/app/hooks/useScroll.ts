@@ -43,16 +43,12 @@ const useScroll = () => {
       certificationsRef,
     ]
   );
-  const redirectionHome = useCallback(
-    () => scrollToSection(homeRef),
-    [homeRef, scrollToSection]
-  );
   const redirectionContactUs = useCallback(
     () => scrollToSection(contactUsRef),
     [contactUsRef, scrollToSection]
   );
 
-  return { scrollToRef, redirectionHome, redirectionContactUs };
+  return { scrollToRef, redirectionContactUs };
 };
 
 export default useScroll;

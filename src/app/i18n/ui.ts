@@ -8,6 +8,7 @@ export const ui = {
     toDark: { es: "Activar modo oscuro", en: "Switch to dark mode" },
     toLight: { es: "Activar modo claro", en: "Switch to light mode" },
   },
+  backToTop: { es: "Volver arriba", en: "Back to top" },
   nav: {
     home: { es: "Sobre mí", en: "About" },
     experian: { es: "Experiencia", en: "Experience" },
